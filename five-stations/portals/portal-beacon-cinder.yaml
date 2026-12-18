@@ -1,0 +1,10 @@
+id: portal-beacon-cinder
+type: passage
+name: Beacon–Cinder portal
+a: beacon-portals
+b: cinder-portals
+nature: portal
+side_a:
+  label: the frame marked Cinder
+side_b:
+  label: the frame marked Beacon

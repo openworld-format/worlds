@@ -1,0 +1,10 @@
+id: portal-anchor-ember
+type: passage
+name: Anchor–Ember portal
+a: anchor-portals
+b: ember-portals
+nature: portal
+side_a:
+  label: the frame marked Ember
+side_b:
+  label: the frame marked Anchor

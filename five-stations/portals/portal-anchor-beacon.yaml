@@ -1,0 +1,10 @@
+id: portal-anchor-beacon
+type: passage
+name: Anchor–Beacon portal
+a: anchor-portals
+b: beacon-portals
+nature: portal
+side_a:
+  label: the frame marked Beacon
+side_b:
+  label: the frame marked Anchor

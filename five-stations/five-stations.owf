@@ -1,0 +1,471 @@
+{
+  "format": "openworld",
+  "version": "0.13",
+  "world": {
+    "title": "The Five Stations",
+    "description": "Five space stations, light years apart, each joined to the other four by portals.\n\nA small example for the OpenWorld Format of places that are connected but nowhere near each other: the stations share no map, and every way between them is a passage."
+  },
+  "objects": [
+    {
+      "id": "five-stations",
+      "type": "location",
+      "name": "The Five Stations",
+      "description": "Five stations, light years apart. No ship makes the trip in a lifetime; a portal does it in a step."
+    },
+    {
+      "id": "portal-anchor-beacon",
+      "type": "passage",
+      "name": "Anchor–Beacon portal",
+      "a": "anchor-portals",
+      "b": "beacon-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Beacon"
+      },
+      "side_b": {
+        "label": "the frame marked Anchor"
+      }
+    },
+    {
+      "id": "portal-anchor-cinder",
+      "type": "passage",
+      "name": "Anchor–Cinder portal",
+      "a": "anchor-portals",
+      "b": "cinder-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Cinder"
+      },
+      "side_b": {
+        "label": "the frame marked Anchor"
+      }
+    },
+    {
+      "id": "portal-anchor-drift",
+      "type": "passage",
+      "name": "Anchor–Drift portal",
+      "a": "anchor-portals",
+      "b": "drift-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Drift"
+      },
+      "side_b": {
+        "label": "the frame marked Anchor"
+      }
+    },
+    {
+      "id": "portal-anchor-ember",
+      "type": "passage",
+      "name": "Anchor–Ember portal",
+      "a": "anchor-portals",
+      "b": "ember-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Ember"
+      },
+      "side_b": {
+        "label": "the frame marked Anchor"
+      }
+    },
+    {
+      "id": "portal-beacon-cinder",
+      "type": "passage",
+      "name": "Beacon–Cinder portal",
+      "a": "beacon-portals",
+      "b": "cinder-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Cinder"
+      },
+      "side_b": {
+        "label": "the frame marked Beacon"
+      }
+    },
+    {
+      "id": "portal-beacon-drift",
+      "type": "passage",
+      "name": "Beacon–Drift portal",
+      "a": "beacon-portals",
+      "b": "drift-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Drift"
+      },
+      "side_b": {
+        "label": "the frame marked Beacon"
+      }
+    },
+    {
+      "id": "portal-beacon-ember",
+      "type": "passage",
+      "name": "Beacon–Ember portal",
+      "a": "beacon-portals",
+      "b": "ember-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Ember"
+      },
+      "side_b": {
+        "label": "the frame marked Beacon"
+      }
+    },
+    {
+      "id": "portal-cinder-drift",
+      "type": "passage",
+      "name": "Cinder–Drift portal",
+      "a": "cinder-portals",
+      "b": "drift-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Drift"
+      },
+      "side_b": {
+        "label": "the frame marked Cinder"
+      }
+    },
+    {
+      "id": "portal-cinder-ember",
+      "type": "passage",
+      "name": "Cinder–Ember portal",
+      "a": "cinder-portals",
+      "b": "ember-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Ember"
+      },
+      "side_b": {
+        "label": "the frame marked Cinder"
+      }
+    },
+    {
+      "id": "portal-drift-ember",
+      "type": "passage",
+      "name": "Drift–Ember portal",
+      "a": "drift-portals",
+      "b": "ember-portals",
+      "nature": "portal",
+      "side_a": {
+        "label": "the frame marked Ember"
+      },
+      "side_b": {
+        "label": "the frame marked Drift"
+      }
+    },
+    {
+      "id": "anchor-airlock",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "anchor-portals",
+      "b": "anchor-ring",
+      "nature": "door"
+    },
+    {
+      "id": "anchor-portals",
+      "type": "location",
+      "name": "Anchor portal room",
+      "parent": "anchor",
+      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
+      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "legend": {
+        "A": "portal-anchor-beacon",
+        "B": "portal-anchor-cinder",
+        "C": "portal-anchor-drift",
+        "D": "portal-anchor-ember",
+        "E": "anchor-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "anchor-ring",
+      "type": "location",
+      "name": "Ring corridor",
+      "parent": "anchor",
+      "description": "A corridor around the hub, its deck worn smooth down the middle by two centuries of boots.",
+      "shape": "A.....\n......\n",
+      "legend": {
+        "A": "anchor-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "anchor",
+      "type": "location",
+      "name": "Anchor Station",
+      "parent": "five-stations",
+      "access": "passages",
+      "entry": "anchor-portals",
+      "description": "The oldest of the five, built around the first portal. Everything here has been repaired at least twice.",
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      }
+    },
+    {
+      "id": "beacon-airlock",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "beacon-portals",
+      "b": "beacon-ring",
+      "nature": "door"
+    },
+    {
+      "id": "beacon-portals",
+      "type": "location",
+      "name": "Beacon portal room",
+      "parent": "beacon",
+      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
+      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "legend": {
+        "A": "portal-anchor-beacon",
+        "B": "portal-beacon-cinder",
+        "C": "portal-beacon-drift",
+        "D": "portal-beacon-ember",
+        "E": "beacon-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "beacon-ring",
+      "type": "location",
+      "name": "Ring corridor",
+      "parent": "beacon",
+      "description": "Windows on the outer side. Every few seconds the light of the great lamp sweeps past.",
+      "shape": "A.....\n......\n",
+      "legend": {
+        "A": "beacon-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "beacon",
+      "type": "location",
+      "name": "Beacon Station",
+      "parent": "five-stations",
+      "access": "passages",
+      "entry": "beacon-portals",
+      "description": "A relay station at the edge of charted space. Its lamps never go out, so that ships without a portal can find it.",
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      }
+    },
+    {
+      "id": "cinder-airlock",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "cinder-portals",
+      "b": "cinder-ring",
+      "nature": "door"
+    },
+    {
+      "id": "cinder-portals",
+      "type": "location",
+      "name": "Cinder portal room",
+      "parent": "cinder",
+      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
+      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "legend": {
+        "A": "portal-anchor-cinder",
+        "B": "portal-beacon-cinder",
+        "C": "portal-cinder-drift",
+        "D": "portal-cinder-ember",
+        "E": "cinder-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "cinder-ring",
+      "type": "location",
+      "name": "Ring corridor",
+      "parent": "cinder",
+      "description": "Hot, dim and red. The outer wall is too warm to touch for long.",
+      "shape": "A.....\n......\n",
+      "legend": {
+        "A": "cinder-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "cinder",
+      "type": "location",
+      "name": "Cinder Station",
+      "parent": "five-stations",
+      "access": "passages",
+      "entry": "cinder-portals",
+      "description": "It hangs close to a dying red star, behind a shield the size of a city.",
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      }
+    },
+    {
+      "id": "drift-airlock",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "drift-portals",
+      "b": "drift-ring",
+      "nature": "door"
+    },
+    {
+      "id": "drift-portals",
+      "type": "location",
+      "name": "Drift portal room",
+      "parent": "drift",
+      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
+      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "legend": {
+        "A": "portal-anchor-drift",
+        "B": "portal-beacon-drift",
+        "C": "portal-cinder-drift",
+        "D": "portal-drift-ember",
+        "E": "drift-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "drift-ring",
+      "type": "location",
+      "name": "Ring corridor",
+      "parent": "drift",
+      "description": "The lights flicker, and the deck leans a little to one side.",
+      "shape": "A.....\n......\n",
+      "legend": {
+        "A": "drift-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "drift",
+      "type": "location",
+      "name": "Drift Station",
+      "parent": "five-stations",
+      "access": "passages",
+      "entry": "drift-portals",
+      "description": "It was never meant to move. Something broke its moorings, and no one is sure where it is now; only the portals still find it.",
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      }
+    },
+    {
+      "id": "ember-airlock",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "ember-portals",
+      "b": "ember-ring",
+      "nature": "door"
+    },
+    {
+      "id": "ember-portals",
+      "type": "location",
+      "name": "Ember portal room",
+      "parent": "ember",
+      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
+      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "legend": {
+        "A": "portal-anchor-ember",
+        "B": "portal-beacon-ember",
+        "C": "portal-cinder-ember",
+        "D": "portal-drift-ember",
+        "E": "ember-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 0,
+        "y": 0
+      }
+    },
+    {
+      "id": "ember-ring",
+      "type": "location",
+      "name": "Ring corridor",
+      "parent": "ember",
+      "description": "Bare ribs and cable on one side, finished panels on the other. It smells of welding.",
+      "shape": "A.....\n......\n",
+      "legend": {
+        "A": "ember-airlock"
+      },
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      },
+      "origin": {
+        "x": 5,
+        "y": 1
+      }
+    },
+    {
+      "id": "ember",
+      "type": "location",
+      "name": "Ember Station",
+      "parent": "five-stations",
+      "access": "passages",
+      "entry": "ember-portals",
+      "description": "The newest, and half built. Crews come through in the morning and go home by portal at night.",
+      "grid": {
+        "size": 5,
+        "unit": "ft"
+      }
+    }
+  ]
+}

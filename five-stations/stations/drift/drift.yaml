@@ -1,0 +1,10 @@
+id: drift
+type: location
+name: Drift Station
+parent: five-stations
+access: passages
+entry: drift-portals
+description: It was never meant to move. Something broke its moorings, and no one is sure where it is now; only the portals still find it.
+grid:
+  size: 5
+  unit: ft

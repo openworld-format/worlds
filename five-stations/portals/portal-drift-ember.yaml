@@ -1,0 +1,10 @@
+id: portal-drift-ember
+type: passage
+name: Drift–Ember portal
+a: drift-portals
+b: ember-portals
+nature: portal
+side_a:
+  label: the frame marked Ember
+side_b:
+  label: the frame marked Drift

@@ -1,0 +1,10 @@
+id: anchor
+type: location
+name: Anchor Station
+parent: five-stations
+access: passages
+entry: anchor-portals
+description: The oldest of the five, built around the first portal. Everything here has been repaired at least twice.
+grid:
+  size: 5
+  unit: ft

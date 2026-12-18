@@ -1,0 +1,10 @@
+id: portal-beacon-ember
+type: passage
+name: Beacon–Ember portal
+a: beacon-portals
+b: ember-portals
+nature: portal
+side_a:
+  label: the frame marked Ember
+side_b:
+  label: the frame marked Beacon

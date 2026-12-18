@@ -1,0 +1,10 @@
+id: portal-anchor-cinder
+type: passage
+name: Anchor–Cinder portal
+a: anchor-portals
+b: cinder-portals
+nature: portal
+side_a:
+  label: the frame marked Cinder
+side_b:
+  label: the frame marked Anchor

@@ -1,0 +1,6 @@
+id: drift-airlock
+type: passage
+name: Airlock
+a: drift-portals
+b: drift-ring
+nature: door

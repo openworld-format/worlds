@@ -1,0 +1,6 @@
+id: beacon-airlock
+type: passage
+name: Airlock
+a: beacon-portals
+b: beacon-ring
+nature: door

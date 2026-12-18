@@ -1,0 +1,16 @@
+id: anchor-ring
+type: location
+name: Ring corridor
+parent: anchor
+description: A corridor around the hub, its deck worn smooth down the middle by two centuries of boots.
+shape: |
+  A.....
+  ......
+legend:
+  A: anchor-airlock
+grid:
+  size: 5
+  unit: ft
+origin:
+  x: 5
+  y: 1

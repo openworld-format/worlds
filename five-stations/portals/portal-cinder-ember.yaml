@@ -1,0 +1,10 @@
+id: portal-cinder-ember
+type: passage
+name: Cinder–Ember portal
+a: cinder-portals
+b: ember-portals
+nature: portal
+side_a:
+  label: the frame marked Ember
+side_b:
+  label: the frame marked Cinder

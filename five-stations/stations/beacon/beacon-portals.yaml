@@ -1,0 +1,22 @@
+id: beacon-portals
+type: location
+name: Beacon portal room
+parent: beacon
+description: Four tall frames stand in the walls, each with the name of a station over it.
+shape: |
+  .A.B.
+  ....E
+  .....
+  .C.D.
+legend:
+  A: portal-anchor-beacon
+  B: portal-beacon-cinder
+  C: portal-beacon-drift
+  D: portal-beacon-ember
+  E: beacon-airlock
+grid:
+  size: 5
+  unit: ft
+origin:
+  x: 0
+  y: 0

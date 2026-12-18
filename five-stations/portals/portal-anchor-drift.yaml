@@ -1,0 +1,10 @@
+id: portal-anchor-drift
+type: passage
+name: Anchor–Drift portal
+a: anchor-portals
+b: drift-portals
+nature: portal
+side_a:
+  label: the frame marked Drift
+side_b:
+  label: the frame marked Anchor

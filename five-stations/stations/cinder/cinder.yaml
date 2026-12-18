@@ -1,0 +1,10 @@
+id: cinder
+type: location
+name: Cinder Station
+parent: five-stations
+access: passages
+entry: cinder-portals
+description: It hangs close to a dying red star, behind a shield the size of a city.
+grid:
+  size: 5
+  unit: ft
