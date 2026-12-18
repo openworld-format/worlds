@@ -1,0 +1,26 @@
+# Checks every world on each pull request: see .github/check.sh.
+# Merging into main requires it (the repository's ruleset asks for the check "Worlds are valid").
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Worlds are valid
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+      - name: The validator, at a fixed version
+        run: npm install -g --ignore-scripts openworld-validator@0.7.0
+      - run: bash .github/check.sh
