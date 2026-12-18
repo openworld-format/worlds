@@ -29,6 +29,8 @@ Send it as a pull request that also adds a line to the table in [README.md](READ
    npx openworld-validator my-world --out my-world/my-world.owf
    ```
 
+   The same check runs on your pull request, which can only be merged once it passes.
+
 2. **Look at it** in the [viewer](https://openworld.observer): "Open an .owf file".
 
 ## Licence
