@@ -3,26 +3,34 @@
   "version": "0.13",
   "world": {
     "title": "The Five Stations",
-    "description": "Five space stations, light years apart, each joined to the other four by portals.\n\nA small example for the OpenWorld Format of places that are connected but nowhere near each other: the stations share no map, and every way between them is a passage."
+    "description": "Five space stations, light years apart, each joined to the other four by portals.\n\nA small example for the OpenWorld Format of places that are connected but nowhere near each other: the stations share no map, and every way between them is a passage. Each station has a plan of its own, and four rooms with a portal, one to each of the others.",
+    "grid": {
+      "size": 5,
+      "unit": "ft"
+    }
   },
   "objects": [
     {
       "id": "five-stations",
       "type": "location",
       "name": "The Five Stations",
+      "access": "passages",
+      "entry": "anchor",
       "description": "Five stations, light years apart. No ship makes the trip in a lifetime; a portal does it in a step."
     },
     {
       "id": "portal-anchor-beacon",
       "type": "passage",
       "name": "Anchor–Beacon portal",
-      "a": "anchor-portals",
-      "b": "beacon-portals",
+      "a": "anchor-beacon-vault",
+      "b": "beacon-anchor-gallery",
       "nature": "portal",
       "side_a": {
+        "direction": "n",
         "label": "the frame marked Beacon"
       },
       "side_b": {
+        "direction": "e",
         "label": "the frame marked Anchor"
       }
     },
@@ -30,13 +38,15 @@
       "id": "portal-anchor-cinder",
       "type": "passage",
       "name": "Anchor–Cinder portal",
-      "a": "anchor-portals",
-      "b": "cinder-portals",
+      "a": "anchor-cinder-vault",
+      "b": "cinder-anchor-cell",
       "nature": "portal",
       "side_a": {
+        "direction": "e",
         "label": "the frame marked Cinder"
       },
       "side_b": {
+        "direction": "ne",
         "label": "the frame marked Anchor"
       }
     },
@@ -44,13 +54,15 @@
       "id": "portal-anchor-drift",
       "type": "passage",
       "name": "Anchor–Drift portal",
-      "a": "anchor-portals",
-      "b": "drift-portals",
+      "a": "anchor-drift-vault",
+      "b": "drift-anchor-hold",
       "nature": "portal",
       "side_a": {
+        "direction": "s",
         "label": "the frame marked Drift"
       },
       "side_b": {
+        "direction": "n",
         "label": "the frame marked Anchor"
       }
     },
@@ -58,13 +70,15 @@
       "id": "portal-anchor-ember",
       "type": "passage",
       "name": "Anchor–Ember portal",
-      "a": "anchor-portals",
-      "b": "ember-portals",
+      "a": "anchor-ember-vault",
+      "b": "ember-anchor-bay",
       "nature": "portal",
       "side_a": {
+        "direction": "w",
         "label": "the frame marked Ember"
       },
       "side_b": {
+        "direction": "n",
         "label": "the frame marked Anchor"
       }
     },
@@ -72,13 +86,15 @@
       "id": "portal-beacon-cinder",
       "type": "passage",
       "name": "Beacon–Cinder portal",
-      "a": "beacon-portals",
-      "b": "cinder-portals",
+      "a": "beacon-cinder-gallery",
+      "b": "cinder-beacon-cell",
       "nature": "portal",
       "side_a": {
+        "direction": "s",
         "label": "the frame marked Cinder"
       },
       "side_b": {
+        "direction": "e",
         "label": "the frame marked Beacon"
       }
     },
@@ -86,13 +102,15 @@
       "id": "portal-beacon-drift",
       "type": "passage",
       "name": "Beacon–Drift portal",
-      "a": "beacon-portals",
-      "b": "drift-portals",
+      "a": "beacon-drift-gallery",
+      "b": "drift-beacon-hold",
       "nature": "portal",
       "side_a": {
+        "direction": "w",
         "label": "the frame marked Drift"
       },
       "side_b": {
+        "direction": "e",
         "label": "the frame marked Beacon"
       }
     },
@@ -100,13 +118,15 @@
       "id": "portal-beacon-ember",
       "type": "passage",
       "name": "Beacon–Ember portal",
-      "a": "beacon-portals",
-      "b": "ember-portals",
+      "a": "beacon-ember-gallery",
+      "b": "ember-beacon-bay",
       "nature": "portal",
       "side_a": {
+        "direction": "n",
         "label": "the frame marked Ember"
       },
       "side_b": {
+        "direction": "n",
         "label": "the frame marked Beacon"
       }
     },
@@ -114,13 +134,15 @@
       "id": "portal-cinder-drift",
       "type": "passage",
       "name": "Cinder–Drift portal",
-      "a": "cinder-portals",
-      "b": "drift-portals",
+      "a": "cinder-drift-cell",
+      "b": "drift-cinder-hold",
       "nature": "portal",
       "side_a": {
+        "direction": "sw",
         "label": "the frame marked Drift"
       },
       "side_b": {
+        "direction": "n",
         "label": "the frame marked Cinder"
       }
     },
@@ -128,13 +150,15 @@
       "id": "portal-cinder-ember",
       "type": "passage",
       "name": "Cinder–Ember portal",
-      "a": "cinder-portals",
-      "b": "ember-portals",
+      "a": "cinder-ember-cell",
+      "b": "ember-cinder-bay",
       "nature": "portal",
       "side_a": {
+        "direction": "w",
         "label": "the frame marked Ember"
       },
       "side_b": {
+        "direction": "s",
         "label": "the frame marked Cinder"
       }
     },
@@ -142,64 +166,130 @@
       "id": "portal-drift-ember",
       "type": "passage",
       "name": "Drift–Ember portal",
-      "a": "drift-portals",
-      "b": "ember-portals",
+      "a": "drift-ember-hold",
+      "b": "ember-drift-bay",
       "nature": "portal",
       "side_a": {
+        "direction": "e",
         "label": "the frame marked Ember"
       },
       "side_b": {
+        "direction": "s",
         "label": "the frame marked Drift"
       }
     },
     {
-      "id": "anchor-airlock",
-      "type": "passage",
-      "name": "Airlock",
-      "a": "anchor-portals",
-      "b": "anchor-ring",
-      "nature": "door"
-    },
-    {
-      "id": "anchor-portals",
+      "id": "anchor-beacon-vault",
       "type": "location",
-      "name": "Anchor portal room",
+      "name": "Beacon Vault",
       "parent": "anchor",
-      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
-      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "description": "Eight walls of black iron. The portal's frame is the oldest thing on the station, and the only one nobody dares to polish.\n\nThe portal here leads to Beacon Station.",
+      "shape": " .A..\n......\n......\n......\n......\n .B..\n",
       "legend": {
         "A": "portal-anchor-beacon",
-        "B": "portal-anchor-cinder",
-        "C": "portal-anchor-drift",
-        "D": "portal-anchor-ember",
-        "E": "anchor-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "B": "anchor-hub-to-beacon-vault"
       },
       "origin": {
-        "x": 0,
+        "x": 7,
         "y": 0
       }
     },
     {
-      "id": "anchor-ring",
+      "id": "anchor-cinder-vault",
       "type": "location",
-      "name": "Ring corridor",
+      "name": "Cinder Vault",
       "parent": "anchor",
-      "description": "A corridor around the hub, its deck worn smooth down the middle by two centuries of boots.",
-      "shape": "A.....\n......\n",
+      "description": "Eight walls of black iron, warm to the hand on the far side, where the portal stands. Coats hang by the door: no one needs them over there.\n\nThe portal here leads to Cinder Station.",
+      "shape": " ....\n......\nB....A\n......\n......\n ....\n",
       "legend": {
-        "A": "anchor-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "portal-anchor-cinder",
+        "B": "anchor-hub-to-cinder-vault"
       },
       "origin": {
-        "x": 5,
-        "y": 1
+        "x": 14,
+        "y": 7
+      }
+    },
+    {
+      "id": "anchor-drift-vault",
+      "type": "location",
+      "name": "Drift Vault",
+      "parent": "anchor",
+      "description": "Eight walls of black iron. The portal hums out of tune, and a rope is tied to a ring in the deck, with a sign: HOLD ON.\n\nThe portal here leads to Drift Station.",
+      "shape": " .B..\n......\n......\n......\n......\n .A..\n",
+      "legend": {
+        "A": "portal-anchor-drift",
+        "B": "anchor-hub-to-drift-vault"
+      },
+      "origin": {
+        "x": 7,
+        "y": 14
+      }
+    },
+    {
+      "id": "anchor-ember-vault",
+      "type": "location",
+      "name": "Ember Vault",
+      "parent": "anchor",
+      "description": "Eight walls of black iron, stacked with crates of rivets, cable and lamps waiting to go through.\n\nThe portal here leads to Ember Station.",
+      "shape": " ....\n......\nA....B\n......\n......\n ....\n",
+      "legend": {
+        "A": "portal-anchor-ember",
+        "B": "anchor-hub-to-ember-vault"
+      },
+      "origin": {
+        "x": 0,
+        "y": 7
+      }
+    },
+    {
+      "id": "anchor-hub-to-beacon-vault",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "anchor-hub",
+      "b": "anchor-beacon-vault",
+      "nature": "door"
+    },
+    {
+      "id": "anchor-hub-to-cinder-vault",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "anchor-hub",
+      "b": "anchor-cinder-vault",
+      "nature": "door"
+    },
+    {
+      "id": "anchor-hub-to-drift-vault",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "anchor-hub",
+      "b": "anchor-drift-vault",
+      "nature": "door"
+    },
+    {
+      "id": "anchor-hub-to-ember-vault",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "anchor-hub",
+      "b": "anchor-ember-vault",
+      "nature": "door"
+    },
+    {
+      "id": "anchor-hub",
+      "type": "location",
+      "name": "The Hub",
+      "parent": "anchor",
+      "description": "A round hall of riveted iron under a low dome. Two centuries of boots have worn a cross into the deck, from door to door.",
+      "shape": "  .A..\n ......\n........\nD......B\n........\n........\n ......\n  .C..\n",
+      "legend": {
+        "A": "anchor-hub-to-beacon-vault",
+        "B": "anchor-hub-to-cinder-vault",
+        "C": "anchor-hub-to-drift-vault",
+        "D": "anchor-hub-to-ember-vault"
+      },
+      "origin": {
+        "x": 6,
+        "y": 6
       }
     },
     {
@@ -208,61 +298,121 @@
       "name": "Anchor Station",
       "parent": "five-stations",
       "access": "passages",
-      "entry": "anchor-portals",
-      "description": "The oldest of the five, built around the first portal. Everything here has been repaired at least twice.",
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+      "entry": "anchor-hub",
+      "description": "The oldest of the five, built around the first portals: a round hub with a vault on each side. Everything here has been repaired at least twice."
+    },
+    {
+      "id": "beacon-anchor-gallery",
+      "type": "location",
+      "name": "Anchor Gallery",
+      "parent": "beacon",
+      "description": "A long white gallery with windows down one side. Every few seconds the beam of the lamp sweeps past them. The portal closes the far end.\n\nThe portal here leads to Anchor Station.",
+      "shape": ".............\n............A\n..B..........\n",
+      "legend": {
+        "A": "portal-anchor-beacon",
+        "B": "beacon-lamp-room-to-anchor-gallery"
+      },
+      "origin": {
+        "x": 8,
+        "y": 5
       }
     },
     {
-      "id": "beacon-airlock",
-      "type": "passage",
-      "name": "Airlock",
-      "a": "beacon-portals",
-      "b": "beacon-ring",
-      "nature": "door"
+      "id": "beacon-cinder-gallery",
+      "type": "location",
+      "name": "Cinder Gallery",
+      "parent": "beacon",
+      "description": "A long white gallery. The windows are smoked glass, and the far end glows faintly red around the portal.\n\nThe portal here leads to Cinder Station.",
+      "shape": "...\n...\nB..\n...\n...\n...\n...\n...\n...\n...\n...\n...\n.A.\n",
+      "legend": {
+        "A": "portal-beacon-cinder",
+        "B": "beacon-lamp-room-to-cinder-gallery"
+      },
+      "origin": {
+        "x": 13,
+        "y": 8
+      }
     },
     {
-      "id": "beacon-portals",
+      "id": "beacon-drift-gallery",
       "type": "location",
-      "name": "Beacon portal room",
+      "name": "Drift Gallery",
       "parent": "beacon",
-      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
-      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "description": "A long white gallery, its walls covered in star charts. On each, someone has marked where Drift was that day. No two agree.\n\nThe portal here leads to Drift Station.",
+      "shape": "..........B..\nA............\n.............\n",
       "legend": {
-        "A": "portal-anchor-beacon",
-        "B": "portal-beacon-cinder",
-        "C": "portal-beacon-drift",
-        "D": "portal-beacon-ember",
-        "E": "beacon-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "portal-beacon-drift",
+        "B": "beacon-lamp-room-to-drift-gallery"
       },
       "origin": {
         "x": 0,
+        "y": 13
+      }
+    },
+    {
+      "id": "beacon-ember-gallery",
+      "type": "location",
+      "name": "Ember Gallery",
+      "parent": "beacon",
+      "description": "A long white gallery that smells of fresh paint: the last one to be opened. The portal at the end is still in its wrapping.\n\nThe portal here leads to Ember Station.",
+      "shape": ".A.\n...\n...\n...\n...\n...\n...\n...\n...\n...\n..B\n...\n...\n",
+      "legend": {
+        "A": "portal-beacon-ember",
+        "B": "beacon-lamp-room-to-ember-gallery"
+      },
+      "origin": {
+        "x": 5,
         "y": 0
       }
     },
     {
-      "id": "beacon-ring",
+      "id": "beacon-lamp-room-to-anchor-gallery",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "beacon-lamp-room",
+      "b": "beacon-anchor-gallery",
+      "nature": "door"
+    },
+    {
+      "id": "beacon-lamp-room-to-cinder-gallery",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "beacon-lamp-room",
+      "b": "beacon-cinder-gallery",
+      "nature": "door"
+    },
+    {
+      "id": "beacon-lamp-room-to-drift-gallery",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "beacon-lamp-room",
+      "b": "beacon-drift-gallery",
+      "nature": "door"
+    },
+    {
+      "id": "beacon-lamp-room-to-ember-gallery",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "beacon-lamp-room",
+      "b": "beacon-ember-gallery",
+      "nature": "door"
+    },
+    {
+      "id": "beacon-lamp-room",
       "type": "location",
-      "name": "Ring corridor",
+      "name": "The Lamp Room",
       "parent": "beacon",
-      "description": "Windows on the outer side. Every few seconds the light of the great lamp sweeps past.",
-      "shape": "A.....\n......\n",
+      "description": "A square room of white light. The great lamp turns in its cage, and everyone here squints.",
+      "shape": "..A..\n.....\nD...B\n.....\n..C..\n",
       "legend": {
-        "A": "beacon-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "beacon-lamp-room-to-anchor-gallery",
+        "B": "beacon-lamp-room-to-cinder-gallery",
+        "C": "beacon-lamp-room-to-drift-gallery",
+        "D": "beacon-lamp-room-to-ember-gallery"
       },
       "origin": {
-        "x": 5,
-        "y": 1
+        "x": 8,
+        "y": 8
       }
     },
     {
@@ -271,61 +421,97 @@
       "name": "Beacon Station",
       "parent": "five-stations",
       "access": "passages",
-      "entry": "beacon-portals",
-      "description": "A relay station at the edge of charted space. Its lamps never go out, so that ships without a portal can find it.",
-      "grid": {
-        "size": 5,
-        "unit": "ft"
-      }
+      "entry": "beacon-lamp-room",
+      "description": "A relay station at the edge of charted space. Four long galleries turn around a great lamp like the blades of a windmill, so that ships without a portal can find it."
     },
     {
-      "id": "cinder-airlock",
+      "id": "cinder-anchor-cell-to-beacon-cell",
       "type": "passage",
       "name": "Airlock",
-      "a": "cinder-portals",
-      "b": "cinder-ring",
+      "a": "cinder-anchor-cell",
+      "b": "cinder-beacon-cell",
       "nature": "door"
     },
     {
-      "id": "cinder-portals",
+      "id": "cinder-anchor-cell",
       "type": "location",
-      "name": "Cinder portal room",
+      "name": "Anchor Cell",
       "parent": "cinder",
-      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
-      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "description": "A six-sided cell at one tip of the horseshoe. It is hot, dim and red, and the wall towards the star is too warm to touch.\n\nThe portal here leads to Anchor Station.",
+      "shape": " ..A\n>....\n.....\n>....\n .B.\n",
       "legend": {
         "A": "portal-anchor-cinder",
-        "B": "portal-beacon-cinder",
-        "C": "portal-cinder-drift",
-        "D": "portal-cinder-ember",
-        "E": "cinder-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "B": "cinder-anchor-cell-to-beacon-cell"
       },
       "origin": {
-        "x": 0,
+        "x": 8,
         "y": 0
       }
     },
     {
-      "id": "cinder-ring",
+      "id": "cinder-beacon-cell-to-drift-cell",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "cinder-beacon-cell",
+      "b": "cinder-drift-cell",
+      "nature": "door"
+    },
+    {
+      "id": "cinder-beacon-cell",
       "type": "location",
-      "name": "Ring corridor",
+      "name": "Beacon Cell",
       "parent": "cinder",
-      "description": "Hot, dim and red. The outer wall is too warm to touch for long.",
-      "shape": "A.....\n......\n",
+      "description": "A six-sided cell lined with dials. All of them measure the shield, and most of them are in the red.\n\nThe portal here leads to Beacon Station.",
+      "shape": "> ..B\n ....\n>....A\n C...\n> ...\n",
       "legend": {
-        "A": "cinder-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "portal-beacon-cinder",
+        "B": "cinder-anchor-cell-to-beacon-cell",
+        "C": "cinder-beacon-cell-to-drift-cell"
       },
       "origin": {
-        "x": 5,
-        "y": 1
+        "x": 7,
+        "y": 5
+      }
+    },
+    {
+      "id": "cinder-drift-cell-to-ember-cell",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "cinder-drift-cell",
+      "b": "cinder-ember-cell",
+      "nature": "door"
+    },
+    {
+      "id": "cinder-drift-cell",
+      "type": "location",
+      "name": "Drift Cell",
+      "parent": "cinder",
+      "description": "A six-sided cell with a floor of black glass: a flare came through here once. The portal was the only thing left standing.\n\nThe portal here leads to Drift Station.",
+      "shape": "> ...\n C...\n>....B\n ....\n> A..\n",
+      "legend": {
+        "A": "portal-cinder-drift",
+        "B": "cinder-beacon-cell-to-drift-cell",
+        "C": "cinder-drift-cell-to-ember-cell"
+      },
+      "origin": {
+        "x": 3,
+        "y": 7
+      }
+    },
+    {
+      "id": "cinder-ember-cell",
+      "type": "location",
+      "name": "Ember Cell",
+      "parent": "cinder",
+      "description": "A six-sided cell at the other tip of the horseshoe, full of shield plates brought in from Ember.\n\nThe portal here leads to Ember Station.",
+      "shape": " ...\n>....\nA....\n>....\n ..B\n",
+      "legend": {
+        "A": "portal-cinder-ember",
+        "B": "cinder-drift-cell-to-ember-cell"
+      },
+      "origin": {
+        "x": 0,
+        "y": 4
       }
     },
     {
@@ -334,38 +520,27 @@
       "name": "Cinder Station",
       "parent": "five-stations",
       "access": "passages",
-      "entry": "cinder-portals",
-      "description": "It hangs close to a dying red star, behind a shield the size of a city.",
-      "grid": {
-        "size": 5,
-        "unit": "ft"
-      }
+      "entry": "cinder-beacon-cell",
+      "description": "Four six-sided cells in a horseshoe, close to a dying red star. There is no hub: each cell opens onto the next, and the space between them holds the shield."
     },
     {
-      "id": "drift-airlock",
+      "id": "drift-anchor-hold-to-beacon-hold",
       "type": "passage",
-      "name": "Airlock",
-      "a": "drift-portals",
-      "b": "drift-ring",
+      "name": "Bent hatch",
+      "a": "drift-anchor-hold",
+      "b": "drift-beacon-hold",
       "nature": "door"
     },
     {
-      "id": "drift-portals",
+      "id": "drift-anchor-hold",
       "type": "location",
-      "name": "Drift portal room",
+      "name": "Anchor Hold",
       "parent": "drift",
-      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
-      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "description": "A hold with its corners crushed in. The lights flicker, and the deck leans towards the break.\n\nThe portal here leads to Anchor Station.",
+      "shape": "  .A..\n ......\n........\n.......\n ....B\n   ..\n",
       "legend": {
         "A": "portal-anchor-drift",
-        "B": "portal-beacon-drift",
-        "C": "portal-cinder-drift",
-        "D": "portal-drift-ember",
-        "E": "drift-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "B": "drift-anchor-hold-to-beacon-hold"
       },
       "origin": {
         "x": 0,
@@ -373,22 +548,83 @@
       }
     },
     {
-      "id": "drift-ring",
+      "id": "drift-beacon-hold",
       "type": "location",
-      "name": "Ring corridor",
+      "name": "Beacon Hold",
       "parent": "drift",
-      "description": "The lights flicker, and the deck leans a little to one side.",
-      "shape": "A.....\n......\n",
+      "description": "Half a hold: one wall is torn metal, patched with whatever was at hand. Through a crack, the other half of the station turns slowly in the dark.\n\nThe portal here leads to Beacon Station.",
+      "shape": "   ...\n  B.....\n .......A\n........\n ... ...\n  .   ..\n",
       "legend": {
-        "A": "drift-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "portal-beacon-drift",
+        "B": "drift-anchor-hold-to-beacon-hold"
       },
       "origin": {
-        "x": 5,
-        "y": 1
+        "x": 4,
+        "y": 3
+      }
+    },
+    {
+      "id": "drift-cinder-hold-to-gangway",
+      "type": "passage",
+      "name": "Bent hatch",
+      "a": "drift-cinder-hold",
+      "b": "drift-gangway",
+      "nature": "door"
+    },
+    {
+      "id": "drift-cinder-hold",
+      "type": "location",
+      "name": "Cinder Hold",
+      "parent": "drift",
+      "description": "A buckled hold where nothing is level. Everything loose has slid into one corner.\n\nThe portal here leads to Cinder Station.",
+      "shape": "    A.\n ......\n........\n.......\n  ...B\n   ..\n",
+      "legend": {
+        "A": "portal-cinder-drift",
+        "B": "drift-cinder-hold-to-gangway"
+      },
+      "origin": {
+        "x": 13,
+        "y": 10
+      }
+    },
+    {
+      "id": "drift-ember-hold",
+      "type": "location",
+      "name": "Ember Hold",
+      "parent": "drift",
+      "description": "A long, torn hold. New panels lean against the walls, sent by Ember and never put up.\n\nThe portal here leads to Ember Station.",
+      "shape": "  B...\n ......A\n........\n......\n  .....\n  ..\n",
+      "legend": {
+        "A": "portal-drift-ember",
+        "B": "drift-gangway-to-ember-hold"
+      },
+      "origin": {
+        "x": 18,
+        "y": 17
+      }
+    },
+    {
+      "id": "drift-gangway-to-ember-hold",
+      "type": "passage",
+      "name": "Bent hatch",
+      "a": "drift-gangway",
+      "b": "drift-ember-hold",
+      "nature": "door"
+    },
+    {
+      "id": "drift-gangway",
+      "type": "location",
+      "name": "Twisted gangway",
+      "parent": "drift",
+      "description": "It was straight once. Now it bends twice, and the handrail is on the ceiling for part of the way.",
+      "shape": "  A.\n ...\n  ..\n .B\n..\n",
+      "legend": {
+        "A": "drift-cinder-hold-to-gangway",
+        "B": "drift-gangway-to-ember-hold"
+      },
+      "origin": {
+        "x": 17,
+        "y": 14
       }
     },
     {
@@ -397,61 +633,146 @@
       "name": "Drift Station",
       "parent": "five-stations",
       "access": "passages",
-      "entry": "drift-portals",
-      "description": "It was never meant to move. Something broke its moorings, and no one is sure where it is now; only the portals still find it.",
-      "grid": {
-        "size": 5,
-        "unit": "ft"
-      }
+      "entry": "drift-anchor-hold",
+      "description": "It broke its moorings, then it broke in two. The halves float side by side with nothing between them, and no one is sure where they are; only the portals still find them.",
+      "notes": "There is no way from one half to the other on the station itself. To cross, the party has to leave through one portal and come back through another: from the Anchor Hold or the Beacon Hold, by way of another station, to the Cinder Hold or the Ember Hold."
     },
     {
-      "id": "ember-airlock",
-      "type": "passage",
-      "name": "Airlock",
-      "a": "ember-portals",
-      "b": "ember-ring",
-      "nature": "door"
-    },
-    {
-      "id": "ember-portals",
+      "id": "ember-anchor-bay",
       "type": "location",
-      "name": "Ember portal room",
+      "name": "Anchor Bay",
       "parent": "ember",
-      "description": "Four tall frames stand in the walls, each with the name of a station over it.",
-      "shape": ".A.B.\n....E\n.....\n.C.D.\n",
+      "description": "A tall, narrow bay, with lockers for a crew of forty down both sides. Most of the crew sleeps on Anchor.\n\nThe portal here leads to Anchor Station.",
+      "shape": ".A..\n....\n....\n....\n....\n....\n....\n....\n.B..\n",
       "legend": {
         "A": "portal-anchor-ember",
-        "B": "portal-beacon-ember",
-        "C": "portal-cinder-ember",
-        "D": "portal-drift-ember",
-        "E": "ember-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "B": "ember-hall-to-anchor-bay"
       },
       "origin": {
-        "x": 0,
+        "x": 1,
         "y": 0
       }
     },
     {
-      "id": "ember-ring",
+      "id": "ember-beacon-bay",
       "type": "location",
-      "name": "Ring corridor",
+      "name": "Beacon Bay",
       "parent": "ember",
-      "description": "Bare ribs and cable on one side, finished panels on the other. It smells of welding.",
-      "shape": "A.....\n......\n",
+      "description": "The widest bay, meant for a lamp as great as Beacon's. The mounting is there; the lamp is not.\n\nThe portal here leads to Beacon Station.",
+      "shape": "....A....\n.........\n.........\n.........\n....B....\n",
       "legend": {
-        "A": "ember-airlock"
-      },
-      "grid": {
-        "size": 5,
-        "unit": "ft"
+        "A": "portal-beacon-ember",
+        "B": "ember-hall-to-beacon-bay"
       },
       "origin": {
-        "x": 5,
-        "y": 1
+        "x": 7,
+        "y": 4
+      }
+    },
+    {
+      "id": "ember-cinder-bay",
+      "type": "location",
+      "name": "Cinder Bay",
+      "parent": "ember",
+      "description": "A low, wide bay where shield plates are cut for Cinder. Sparks have pitted the deck.\n\nThe portal here leads to Cinder Station.",
+      "shape": "....B.....\n..........\n..........\n....A.....\n",
+      "legend": {
+        "A": "portal-cinder-ember",
+        "B": "ember-hall-to-cinder-bay"
+      },
+      "origin": {
+        "x": 3,
+        "y": 11
+      }
+    },
+    {
+      "id": "ember-drift-bay",
+      "type": "location",
+      "name": "Drift Bay",
+      "parent": "ember",
+      "description": "A deep bay. The way to its portal is marked with yellow paint, and with the word WHY in smaller letters.\n\nThe portal here leads to Drift Station.",
+      "shape": ".B..\n....\n....\n....\n....\n....\n....\n.A..\n",
+      "legend": {
+        "A": "portal-drift-ember",
+        "B": "ember-hall-to-drift-bay"
+      },
+      "origin": {
+        "x": 15,
+        "y": 11
+      }
+    },
+    {
+      "id": "ember-hall-to-anchor-bay",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "ember-hall",
+      "b": "ember-anchor-bay",
+      "nature": "door"
+    },
+    {
+      "id": "ember-hall-to-beacon-bay",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "ember-hall",
+      "b": "ember-beacon-bay",
+      "nature": "door"
+    },
+    {
+      "id": "ember-hall-to-cinder-bay",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "ember-hall",
+      "b": "ember-cinder-bay",
+      "nature": "door"
+    },
+    {
+      "id": "ember-hall-to-drift-bay",
+      "type": "passage",
+      "name": "Airlock",
+      "a": "ember-hall",
+      "b": "ember-drift-bay",
+      "nature": "door"
+    },
+    {
+      "id": "ember-hall-to-scaffold",
+      "type": "passage",
+      "name": "Doorway",
+      "a": "ember-hall",
+      "b": "ember-scaffold",
+      "nature": "opening"
+    },
+    {
+      "id": "ember-hall",
+      "type": "location",
+      "name": "The Long Hall",
+      "parent": "ember",
+      "description": "A hundred and twenty feet of clean, straight corridor. It smells of welding.",
+      "shape": "..A........B........E...\n.......C........D.......\n",
+      "legend": {
+        "A": "ember-hall-to-anchor-bay",
+        "B": "ember-hall-to-beacon-bay",
+        "C": "ember-hall-to-cinder-bay",
+        "D": "ember-hall-to-drift-bay",
+        "E": "ember-hall-to-scaffold"
+      },
+      "origin": {
+        "x": 0,
+        "y": 9
+      }
+    },
+    {
+      "id": "ember-scaffold",
+      "type": "location",
+      "name": "Unfinished bay",
+      "parent": "ember",
+      "description": "Bare ribs and cable. Past the last panels there is only a thin membrane, and the stars.",
+      "shape": ". . .\n.....\n. . .\n.....\n..A..\n",
+      "legend": {
+        "A": "ember-hall-to-scaffold"
+      },
+      "origin": {
+        "x": 18,
+        "y": 4
       }
     },
     {
@@ -460,12 +781,8 @@
       "name": "Ember Station",
       "parent": "five-stations",
       "access": "passages",
-      "entry": "ember-portals",
-      "description": "The newest, and half built. Crews come through in the morning and go home by portal at night.",
-      "grid": {
-        "size": 5,
-        "unit": "ft"
-      }
+      "entry": "ember-hall",
+      "description": "The newest, and half built: one straight hall, with square-cornered bays of every size bolted on as they arrive. Crews come through in the morning and go home by portal at night."
     }
   ]
 }

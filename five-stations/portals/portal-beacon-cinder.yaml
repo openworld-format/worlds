@@ -1,10 +1,12 @@
 id: portal-beacon-cinder
 type: passage
 name: Beacon–Cinder portal
-a: beacon-portals
-b: cinder-portals
+a: beacon-cinder-gallery
+b: cinder-beacon-cell
 nature: portal
 side_a:
+  direction: s
   label: the frame marked Cinder
 side_b:
+  direction: e
   label: the frame marked Beacon

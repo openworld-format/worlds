@@ -1,0 +1,21 @@
+id: drift-anchor-hold
+type: location
+name: Anchor Hold
+parent: drift
+description: |-
+  A hold with its corners crushed in. The lights flicker, and the deck leans towards the break.
+
+  The portal here leads to Anchor Station.
+shape: |2
+    .A..
+   ......
+  ........
+  .......
+   ....B
+     ..
+legend:
+  A: portal-anchor-drift
+  B: drift-anchor-hold-to-beacon-hold
+origin:
+  x: 0
+  y: 0

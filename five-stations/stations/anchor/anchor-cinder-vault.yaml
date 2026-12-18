@@ -1,0 +1,21 @@
+id: anchor-cinder-vault
+type: location
+name: Cinder Vault
+parent: anchor
+description: |-
+  Eight walls of black iron, warm to the hand on the far side, where the portal stands. Coats hang by the door: no one needs them over there.
+
+  The portal here leads to Cinder Station.
+shape: |2
+   ....
+  ......
+  B....A
+  ......
+  ......
+   ....
+legend:
+  A: portal-anchor-cinder
+  B: anchor-hub-to-cinder-vault
+origin:
+  x: 14
+  y: 7

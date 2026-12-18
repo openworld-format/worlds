@@ -1,0 +1,6 @@
+id: anchor-hub-to-drift-vault
+type: passage
+name: Airlock
+a: anchor-hub
+b: anchor-drift-vault
+nature: door

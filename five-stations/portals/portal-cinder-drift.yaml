@@ -1,10 +1,12 @@
 id: portal-cinder-drift
 type: passage
 name: Cinder–Drift portal
-a: cinder-portals
-b: drift-portals
+a: cinder-drift-cell
+b: drift-cinder-hold
 nature: portal
 side_a:
+  direction: sw
   label: the frame marked Drift
 side_b:
+  direction: n
   label: the frame marked Cinder

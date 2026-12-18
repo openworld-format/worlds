@@ -1,10 +1,12 @@
 id: portal-anchor-ember
 type: passage
 name: Anchor–Ember portal
-a: anchor-portals
-b: ember-portals
+a: anchor-ember-vault
+b: ember-anchor-bay
 nature: portal
 side_a:
+  direction: w
   label: the frame marked Ember
 side_b:
+  direction: n
   label: the frame marked Anchor

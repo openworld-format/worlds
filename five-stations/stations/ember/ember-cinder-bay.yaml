@@ -1,0 +1,19 @@
+id: ember-cinder-bay
+type: location
+name: Cinder Bay
+parent: ember
+description: |-
+  A low, wide bay where shield plates are cut for Cinder. Sparks have pitted the deck.
+
+  The portal here leads to Cinder Station.
+shape: |
+  ....B.....
+  ..........
+  ..........
+  ....A.....
+legend:
+  A: portal-cinder-ember
+  B: ember-hall-to-cinder-bay
+origin:
+  x: 3
+  y: 11

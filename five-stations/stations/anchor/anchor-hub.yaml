@@ -1,0 +1,22 @@
+id: anchor-hub
+type: location
+name: The Hub
+parent: anchor
+description: A round hall of riveted iron under a low dome. Two centuries of boots have worn a cross into the deck, from door to door.
+shape: |2
+    .A..
+   ......
+  ........
+  D......B
+  ........
+  ........
+   ......
+    .C..
+legend:
+  A: anchor-hub-to-beacon-vault
+  B: anchor-hub-to-cinder-vault
+  C: anchor-hub-to-drift-vault
+  D: anchor-hub-to-ember-vault
+origin:
+  x: 6
+  y: 6

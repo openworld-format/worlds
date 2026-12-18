@@ -1,0 +1,20 @@
+id: cinder-ember-cell
+type: location
+name: Ember Cell
+parent: cinder
+description: |-
+  A six-sided cell at the other tip of the horseshoe, full of shield plates brought in from Ember.
+
+  The portal here leads to Ember Station.
+shape: |2
+   ...
+  >....
+  A....
+  >....
+   ..B
+legend:
+  A: portal-cinder-ember
+  B: cinder-drift-cell-to-ember-cell
+origin:
+  x: 0
+  y: 4

@@ -1,0 +1,6 @@
+id: ember-hall-to-scaffold
+type: passage
+name: Doorway
+a: ember-hall
+b: ember-scaffold
+nature: opening

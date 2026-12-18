@@ -1,6 +1,0 @@
-id: anchor-airlock
-type: passage
-name: Airlock
-a: anchor-portals
-b: anchor-ring
-nature: door

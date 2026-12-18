@@ -1,0 +1,6 @@
+id: beacon-lamp-room-to-cinder-gallery
+type: passage
+name: Airlock
+a: beacon-lamp-room
+b: beacon-cinder-gallery
+nature: door

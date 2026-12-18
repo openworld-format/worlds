@@ -1,0 +1,21 @@
+id: drift-cinder-hold
+type: location
+name: Cinder Hold
+parent: drift
+description: |-
+  A buckled hold where nothing is level. Everything loose has slid into one corner.
+
+  The portal here leads to Cinder Station.
+shape: |2
+      A.
+   ......
+  ........
+  .......
+    ...B
+     ..
+legend:
+  A: portal-cinder-drift
+  B: drift-cinder-hold-to-gangway
+origin:
+  x: 13
+  y: 10

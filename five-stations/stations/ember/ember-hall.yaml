@@ -1,0 +1,17 @@
+id: ember-hall
+type: location
+name: The Long Hall
+parent: ember
+description: A hundred and twenty feet of clean, straight corridor. It smells of welding.
+shape: |
+  ..A........B........E...
+  .......C........D.......
+legend:
+  A: ember-hall-to-anchor-bay
+  B: ember-hall-to-beacon-bay
+  C: ember-hall-to-cinder-bay
+  D: ember-hall-to-drift-bay
+  E: ember-hall-to-scaffold
+origin:
+  x: 0
+  y: 9

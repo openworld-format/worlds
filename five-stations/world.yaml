@@ -5,4 +5,7 @@ world:
   description: |-
     Five space stations, light years apart, each joined to the other four by portals.
 
-    A small example for the OpenWorld Format of places that are connected but nowhere near each other: the stations share no map, and every way between them is a passage.
+    A small example for the OpenWorld Format of places that are connected but nowhere near each other: the stations share no map, and every way between them is a passage. Each station has a plan of its own, and four rooms with a portal, one to each of the others.
+  grid:
+    size: 5
+    unit: ft

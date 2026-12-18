@@ -1,10 +1,12 @@
 id: portal-anchor-drift
 type: passage
 name: Anchor–Drift portal
-a: anchor-portals
-b: drift-portals
+a: anchor-drift-vault
+b: drift-anchor-hold
 nature: portal
 side_a:
+  direction: s
   label: the frame marked Drift
 side_b:
+  direction: n
   label: the frame marked Anchor

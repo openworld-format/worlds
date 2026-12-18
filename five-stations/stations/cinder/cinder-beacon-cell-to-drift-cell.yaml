@@ -1,0 +1,6 @@
+id: cinder-beacon-cell-to-drift-cell
+type: passage
+name: Airlock
+a: cinder-beacon-cell
+b: cinder-drift-cell
+nature: door

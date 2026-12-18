@@ -1,0 +1,6 @@
+id: beacon-lamp-room-to-drift-gallery
+type: passage
+name: Airlock
+a: beacon-lamp-room
+b: beacon-drift-gallery
+nature: door

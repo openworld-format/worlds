@@ -1,6 +1,0 @@
-id: ember-airlock
-type: passage
-name: Airlock
-a: ember-portals
-b: ember-ring
-nature: door

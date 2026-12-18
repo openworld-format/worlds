@@ -1,10 +1,12 @@
 id: portal-beacon-drift
 type: passage
 name: Beacon–Drift portal
-a: beacon-portals
-b: drift-portals
+a: beacon-drift-gallery
+b: drift-beacon-hold
 nature: portal
 side_a:
+  direction: w
   label: the frame marked Drift
 side_b:
+  direction: e
   label: the frame marked Beacon

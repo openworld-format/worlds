@@ -1,0 +1,6 @@
+id: drift-cinder-hold-to-gangway
+type: passage
+name: Bent hatch
+a: drift-cinder-hold
+b: drift-gangway
+nature: door

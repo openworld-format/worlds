@@ -1,0 +1,19 @@
+id: beacon-lamp-room
+type: location
+name: The Lamp Room
+parent: beacon
+description: A square room of white light. The great lamp turns in its cage, and everyone here squints.
+shape: |
+  ..A..
+  .....
+  D...B
+  .....
+  ..C..
+legend:
+  A: beacon-lamp-room-to-anchor-gallery
+  B: beacon-lamp-room-to-cinder-gallery
+  C: beacon-lamp-room-to-drift-gallery
+  D: beacon-lamp-room-to-ember-gallery
+origin:
+  x: 8
+  y: 8

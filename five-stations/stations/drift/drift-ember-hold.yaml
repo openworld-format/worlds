@@ -1,0 +1,21 @@
+id: drift-ember-hold
+type: location
+name: Ember Hold
+parent: drift
+description: |-
+  A long, torn hold. New panels lean against the walls, sent by Ember and never put up.
+
+  The portal here leads to Ember Station.
+shape: |2
+    B...
+   ......A
+  ........
+  ......
+    .....
+    ..
+legend:
+  A: portal-drift-ember
+  B: drift-gangway-to-ember-hold
+origin:
+  x: 18
+  y: 17

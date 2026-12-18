@@ -3,8 +3,6 @@ type: location
 name: Drift Station
 parent: five-stations
 access: passages
-entry: drift-portals
-description: It was never meant to move. Something broke its moorings, and no one is sure where it is now; only the portals still find it.
-grid:
-  size: 5
-  unit: ft
+entry: drift-anchor-hold
+description: It broke its moorings, then it broke in two. The halves float side by side with nothing between them, and no one is sure where they are; only the portals still find them.
+notes: "There is no way from one half to the other on the station itself. To cross, the party has to leave through one portal and come back through another: from the Anchor Hold or the Beacon Hold, by way of another station, to the Cinder Hold or the Ember Hold."

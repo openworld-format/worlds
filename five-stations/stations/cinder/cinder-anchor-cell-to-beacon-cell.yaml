@@ -1,0 +1,6 @@
+id: cinder-anchor-cell-to-beacon-cell
+type: passage
+name: Airlock
+a: cinder-anchor-cell
+b: cinder-beacon-cell
+nature: door

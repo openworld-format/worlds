@@ -1,0 +1,18 @@
+id: beacon-anchor-gallery
+type: location
+name: Anchor Gallery
+parent: beacon
+description: |-
+  A long white gallery with windows down one side. Every few seconds the beam of the lamp sweeps past them. The portal closes the far end.
+
+  The portal here leads to Anchor Station.
+shape: |
+  .............
+  ............A
+  ..B..........
+legend:
+  A: portal-anchor-beacon
+  B: beacon-lamp-room-to-anchor-gallery
+origin:
+  x: 8
+  y: 5

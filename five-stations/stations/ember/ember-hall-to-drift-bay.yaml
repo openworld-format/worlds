@@ -1,0 +1,6 @@
+id: ember-hall-to-drift-bay
+type: passage
+name: Airlock
+a: ember-hall
+b: ember-drift-bay
+nature: door

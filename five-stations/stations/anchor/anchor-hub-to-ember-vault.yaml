@@ -1,0 +1,6 @@
+id: anchor-hub-to-ember-vault
+type: passage
+name: Airlock
+a: anchor-hub
+b: anchor-ember-vault
+nature: door

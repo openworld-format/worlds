@@ -1,0 +1,6 @@
+id: beacon-lamp-room-to-anchor-gallery
+type: passage
+name: Airlock
+a: beacon-lamp-room
+b: beacon-anchor-gallery
+nature: door

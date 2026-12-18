@@ -1,0 +1,21 @@
+id: drift-beacon-hold
+type: location
+name: Beacon Hold
+parent: drift
+description: |-
+  Half a hold: one wall is torn metal, patched with whatever was at hand. Through a crack, the other half of the station turns slowly in the dark.
+
+  The portal here leads to Beacon Station.
+shape: |2
+     ...
+    B.....
+   .......A
+  ........
+   ... ...
+    .   ..
+legend:
+  A: portal-beacon-drift
+  B: drift-anchor-hold-to-beacon-hold
+origin:
+  x: 4
+  y: 3

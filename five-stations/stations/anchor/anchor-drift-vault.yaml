@@ -1,0 +1,21 @@
+id: anchor-drift-vault
+type: location
+name: Drift Vault
+parent: anchor
+description: |-
+  Eight walls of black iron. The portal hums out of tune, and a rope is tied to a ring in the deck, with a sign: HOLD ON.
+
+  The portal here leads to Drift Station.
+shape: |2
+   .B..
+  ......
+  ......
+  ......
+  ......
+   .A..
+legend:
+  A: portal-anchor-drift
+  B: anchor-hub-to-drift-vault
+origin:
+  x: 7
+  y: 14

@@ -1,10 +1,12 @@
 id: portal-drift-ember
 type: passage
 name: Drift–Ember portal
-a: drift-portals
-b: ember-portals
+a: drift-ember-hold
+b: ember-drift-bay
 nature: portal
 side_a:
+  direction: e
   label: the frame marked Ember
 side_b:
+  direction: s
   label: the frame marked Drift

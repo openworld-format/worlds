@@ -3,8 +3,5 @@ type: location
 name: Ember Station
 parent: five-stations
 access: passages
-entry: ember-portals
-description: The newest, and half built. Crews come through in the morning and go home by portal at night.
-grid:
-  size: 5
-  unit: ft
+entry: ember-hall
+description: "The newest, and half built: one straight hall, with square-cornered bays of every size bolted on as they arrive. Crews come through in the morning and go home by portal at night."

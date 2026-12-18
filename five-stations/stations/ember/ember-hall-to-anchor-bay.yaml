@@ -1,0 +1,6 @@
+id: ember-hall-to-anchor-bay
+type: passage
+name: Airlock
+a: ember-hall
+b: ember-anchor-bay
+nature: door

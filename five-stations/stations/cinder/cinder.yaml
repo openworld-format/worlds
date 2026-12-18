@@ -3,8 +3,5 @@ type: location
 name: Cinder Station
 parent: five-stations
 access: passages
-entry: cinder-portals
-description: It hangs close to a dying red star, behind a shield the size of a city.
-grid:
-  size: 5
-  unit: ft
+entry: cinder-beacon-cell
+description: "Four six-sided cells in a horseshoe, close to a dying red star. There is no hub: each cell opens onto the next, and the space between them holds the shield."

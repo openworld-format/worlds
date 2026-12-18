@@ -1,0 +1,20 @@
+id: cinder-anchor-cell
+type: location
+name: Anchor Cell
+parent: cinder
+description: |-
+  A six-sided cell at one tip of the horseshoe. It is hot, dim and red, and the wall towards the star is too warm to touch.
+
+  The portal here leads to Anchor Station.
+shape: |2
+   ..A
+  >....
+  .....
+  >....
+   .B.
+legend:
+  A: portal-anchor-cinder
+  B: cinder-anchor-cell-to-beacon-cell
+origin:
+  x: 8
+  y: 0

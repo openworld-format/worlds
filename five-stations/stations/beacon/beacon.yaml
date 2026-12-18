@@ -3,8 +3,5 @@ type: location
 name: Beacon Station
 parent: five-stations
 access: passages
-entry: beacon-portals
-description: A relay station at the edge of charted space. Its lamps never go out, so that ships without a portal can find it.
-grid:
-  size: 5
-  unit: ft
+entry: beacon-lamp-room
+description: A relay station at the edge of charted space. Four long galleries turn around a great lamp like the blades of a windmill, so that ships without a portal can find it.

@@ -1,0 +1,6 @@
+id: anchor-hub-to-cinder-vault
+type: passage
+name: Airlock
+a: anchor-hub
+b: anchor-cinder-vault
+nature: door

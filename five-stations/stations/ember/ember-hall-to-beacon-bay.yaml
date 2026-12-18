@@ -1,0 +1,6 @@
+id: ember-hall-to-beacon-bay
+type: passage
+name: Airlock
+a: ember-hall
+b: ember-beacon-bay
+nature: door

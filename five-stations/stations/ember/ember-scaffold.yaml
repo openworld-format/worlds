@@ -1,0 +1,16 @@
+id: ember-scaffold
+type: location
+name: Unfinished bay
+parent: ember
+description: Bare ribs and cable. Past the last panels there is only a thin membrane, and the stars.
+shape: |
+  . . .
+  .....
+  . . .
+  .....
+  ..A..
+legend:
+  A: ember-hall-to-scaffold
+origin:
+  x: 18
+  y: 4

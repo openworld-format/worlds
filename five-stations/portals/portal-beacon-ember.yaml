@@ -1,10 +1,12 @@
 id: portal-beacon-ember
 type: passage
 name: Beacon–Ember portal
-a: beacon-portals
-b: ember-portals
+a: beacon-ember-gallery
+b: ember-beacon-bay
 nature: portal
 side_a:
+  direction: n
   label: the frame marked Ember
 side_b:
+  direction: n
   label: the frame marked Beacon

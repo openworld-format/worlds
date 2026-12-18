@@ -1,0 +1,6 @@
+id: cinder-drift-cell-to-ember-cell
+type: passage
+name: Airlock
+a: cinder-drift-cell
+b: cinder-ember-cell
+nature: door

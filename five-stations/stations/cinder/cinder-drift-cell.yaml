@@ -1,0 +1,21 @@
+id: cinder-drift-cell
+type: location
+name: Drift Cell
+parent: cinder
+description: |-
+  A six-sided cell with a floor of black glass: a flare came through here once. The portal was the only thing left standing.
+
+  The portal here leads to Drift Station.
+shape: |
+  > ...
+   C...
+  >....B
+   ....
+  > A..
+legend:
+  A: portal-cinder-drift
+  B: cinder-beacon-cell-to-drift-cell
+  C: cinder-drift-cell-to-ember-cell
+origin:
+  x: 3
+  y: 7

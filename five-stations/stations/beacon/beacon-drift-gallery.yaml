@@ -1,0 +1,18 @@
+id: beacon-drift-gallery
+type: location
+name: Drift Gallery
+parent: beacon
+description: |-
+  A long white gallery, its walls covered in star charts. On each, someone has marked where Drift was that day. No two agree.
+
+  The portal here leads to Drift Station.
+shape: |
+  ..........B..
+  A............
+  .............
+legend:
+  A: portal-beacon-drift
+  B: beacon-lamp-room-to-drift-gallery
+origin:
+  x: 0
+  y: 13

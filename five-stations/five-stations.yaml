@@ -1,4 +1,6 @@
 id: five-stations
 type: location
 name: The Five Stations
+access: passages
+entry: anchor
 description: Five stations, light years apart. No ship makes the trip in a lifetime; a portal does it in a step.

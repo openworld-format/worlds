@@ -1,0 +1,17 @@
+id: drift-gangway
+type: location
+name: Twisted gangway
+parent: drift
+description: It was straight once. Now it bends twice, and the handrail is on the ceiling for part of the way.
+shape: |2
+    A.
+   ...
+    ..
+   .B
+  ..
+legend:
+  A: drift-cinder-hold-to-gangway
+  B: drift-gangway-to-ember-hold
+origin:
+  x: 17
+  y: 14

@@ -1,0 +1,6 @@
+id: drift-gangway-to-ember-hold
+type: passage
+name: Bent hatch
+a: drift-gangway
+b: drift-ember-hold
+nature: door

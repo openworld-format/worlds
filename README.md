@@ -6,7 +6,7 @@ Worlds for tabletop role-playing games, written in the [OpenWorld Format](https:
 
 | World | What it is | Licence |
 |---|---|---|
-| [The Five Stations](five-stations) · [open it](https://openworld.observer/world?from=https://github.com/openworld-format/worlds/blob/main/five-stations/five-stations.owf) | Five space stations, light years apart, joined by portals. A small example of places that are connected but not next to each other. | CC BY 4.0 |
+| [The Five Stations](five-stations) · [open it](https://openworld.observer/world?from=https://github.com/openworld-format/worlds/blob/main/five-stations/five-stations.owf#anchor-hub) | Five space stations, light years apart, each with a plan of its own and a portal to each of the others. A small example of places that are connected but not next to each other. | CC BY 4.0 |
 
 Two larger examples are kept with the [specification](https://github.com/openworld-format/spec/tree/main/examples):
 

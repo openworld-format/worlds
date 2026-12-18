@@ -1,0 +1,23 @@
+id: ember-drift-bay
+type: location
+name: Drift Bay
+parent: ember
+description: |-
+  A deep bay. The way to its portal is marked with yellow paint, and with the word WHY in smaller letters.
+
+  The portal here leads to Drift Station.
+shape: |
+  .B..
+  ....
+  ....
+  ....
+  ....
+  ....
+  ....
+  .A..
+legend:
+  A: portal-drift-ember
+  B: ember-hall-to-drift-bay
+origin:
+  x: 15
+  y: 11

@@ -1,0 +1,21 @@
+id: anchor-ember-vault
+type: location
+name: Ember Vault
+parent: anchor
+description: |-
+  Eight walls of black iron, stacked with crates of rivets, cable and lamps waiting to go through.
+
+  The portal here leads to Ember Station.
+shape: |2
+   ....
+  ......
+  A....B
+  ......
+  ......
+   ....
+legend:
+  A: portal-anchor-ember
+  B: anchor-hub-to-ember-vault
+origin:
+  x: 0
+  y: 7

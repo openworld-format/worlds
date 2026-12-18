@@ -1,0 +1,20 @@
+id: ember-beacon-bay
+type: location
+name: Beacon Bay
+parent: ember
+description: |-
+  The widest bay, meant for a lamp as great as Beacon's. The mounting is there; the lamp is not.
+
+  The portal here leads to Beacon Station.
+shape: |
+  ....A....
+  .........
+  .........
+  .........
+  ....B....
+legend:
+  A: portal-beacon-ember
+  B: ember-hall-to-beacon-bay
+origin:
+  x: 7
+  y: 4

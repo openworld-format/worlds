@@ -1,0 +1,21 @@
+id: cinder-beacon-cell
+type: location
+name: Beacon Cell
+parent: cinder
+description: |-
+  A six-sided cell lined with dials. All of them measure the shield, and most of them are in the red.
+
+  The portal here leads to Beacon Station.
+shape: |
+  > ..B
+   ....
+  >....A
+   C...
+  > ...
+legend:
+  A: portal-beacon-cinder
+  B: cinder-anchor-cell-to-beacon-cell
+  C: cinder-beacon-cell-to-drift-cell
+origin:
+  x: 7
+  y: 5

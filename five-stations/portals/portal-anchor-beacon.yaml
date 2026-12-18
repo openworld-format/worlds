@@ -1,10 +1,12 @@
 id: portal-anchor-beacon
 type: passage
 name: Anchor–Beacon portal
-a: anchor-portals
-b: beacon-portals
+a: anchor-beacon-vault
+b: beacon-anchor-gallery
 nature: portal
 side_a:
+  direction: n
   label: the frame marked Beacon
 side_b:
+  direction: e
   label: the frame marked Anchor

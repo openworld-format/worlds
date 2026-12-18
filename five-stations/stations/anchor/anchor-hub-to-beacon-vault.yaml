@@ -1,0 +1,6 @@
+id: anchor-hub-to-beacon-vault
+type: passage
+name: Airlock
+a: anchor-hub
+b: anchor-beacon-vault
+nature: door

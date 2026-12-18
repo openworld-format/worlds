@@ -1,6 +1,0 @@
-id: cinder-airlock
-type: passage
-name: Airlock
-a: cinder-portals
-b: cinder-ring
-nature: door

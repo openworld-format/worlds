@@ -1,0 +1,24 @@
+id: ember-anchor-bay
+type: location
+name: Anchor Bay
+parent: ember
+description: |-
+  A tall, narrow bay, with lockers for a crew of forty down both sides. Most of the crew sleeps on Anchor.
+
+  The portal here leads to Anchor Station.
+shape: |
+  .A..
+  ....
+  ....
+  ....
+  ....
+  ....
+  ....
+  ....
+  .B..
+legend:
+  A: portal-anchor-ember
+  B: ember-hall-to-anchor-bay
+origin:
+  x: 1
+  y: 0
