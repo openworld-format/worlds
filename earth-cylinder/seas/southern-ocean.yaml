@@ -1,0 +1,13 @@
+id: southern-ocean
+type: location
+name: The Southern Ocean
+parent: the-seas
+ground: ocean
+terrain:
+  "-": coast
+origin:
+  x: 0
+  y: 34
+shape: |
+  .......................--.......................................................
+  >

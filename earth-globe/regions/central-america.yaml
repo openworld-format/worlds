@@ -1,0 +1,12 @@
+id: central-america
+type: location
+name: Central America and the Antilles
+parent: north-america
+ground: jungle
+origin:
+  x: 20
+  y: 19
+shape: |
+  >    .
+  ..
+  > .

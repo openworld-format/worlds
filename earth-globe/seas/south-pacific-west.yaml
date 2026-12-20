@@ -1,0 +1,26 @@
+id: south-pacific-west
+type: location
+name: The South Pacific, west
+parent: the-seas
+ground: ocean
+terrain:
+  "-": coast
+origin:
+  x: 68
+  y: 24
+shape: |2
+           ...
+  >.-  -.......
+   .-  -......
+  >    -.......
+       -.....-
+  >    --..---
+        -.- --
+  >      -.--..
+         -....
+  >       -..--
+         -..-
+  >      --.- -
+          -.--
+  >       -....
+          ...

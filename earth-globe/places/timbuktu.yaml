@@ -1,0 +1,10 @@
+id: timbuktu
+type: location
+name: Timbuktu
+parent: africa
+site: town
+description: Where the caravans of the Sahara meet the boats of the Niger.
+ground: desert
+origin:
+  x: 39
+  y: 20

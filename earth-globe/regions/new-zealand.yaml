@@ -1,0 +1,13 @@
+id: new-zealand
+type: location
+name: New Zealand
+parent: oceania
+ground: forest
+terrain:
+  m: mountains
+origin:
+  x: 78
+  y: 34
+shape: |2
+   .
+  >m

@@ -1,0 +1,16 @@
+id: orinoco
+type: location
+name: The Orinoco and the Guianas
+parent: south-america
+ground: jungle
+terrain:
+  m: mountains
+  v: savanna
+origin:
+  x: 22
+  y: 17
+shape: |
+  > v
+   mvvv
+  >m.. .
+   ..

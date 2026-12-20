@@ -1,0 +1,16 @@
+id: persia
+type: location
+name: Persia and the Hindu Kush
+parent: asia
+ground: desert
+terrain:
+  g: grassland
+  m: mountains
+origin:
+  x: 50
+  y: 10
+shape: |
+  g .
+  >m..gm
+   m..g
+  >  g

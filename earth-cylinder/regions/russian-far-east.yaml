@@ -1,0 +1,20 @@
+id: russian-far-east
+type: location
+name: The Russian Far East
+parent: asia
+ground: mountains
+terrain:
+  w: forest
+  t: taiga
+  u: tundra
+origin:
+  x: 68
+  y: 2
+shape: |2
+   .uuuuu.. uu
+  >..........uuu
+   ...... tt
+  >ttt   tt
+   tt    t
+  >www
+    w

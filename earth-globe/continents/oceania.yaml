@@ -1,0 +1,5 @@
+id: oceania
+type: location
+name: Oceania
+parent: earth
+group: true

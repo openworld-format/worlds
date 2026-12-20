@@ -1,0 +1,10 @@
+id: mexico-city
+type: location
+name: Mexico City
+parent: north-america
+site: city
+description: Built on a lake, on top of Tenochtitlan.
+ground: mountains
+origin:
+  x: 18
+  y: 19

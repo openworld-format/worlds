@@ -1,0 +1,10 @@
+id: sydney
+type: location
+name: Sydney
+parent: oceania
+site: port
+description: A harbour with a hundred coves.
+ground: hills
+origin:
+  x: 74
+  y: 33

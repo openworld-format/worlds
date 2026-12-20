@@ -1,0 +1,10 @@
+id: nairobi
+type: location
+name: Nairobi
+parent: africa
+site: city
+description: A cool high plain, with the savanna at its gates.
+ground: savanna
+origin:
+  x: 48
+  y: 24

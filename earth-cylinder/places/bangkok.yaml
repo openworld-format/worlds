@@ -1,0 +1,10 @@
+id: bangkok
+type: location
+name: Bangkok
+parent: asia
+site: port
+description: A city of canals and gilded roofs.
+ground: jungle
+origin:
+  x: 62
+  y: 16

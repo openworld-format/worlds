@@ -1,0 +1,10 @@
+id: north-pole
+type: location
+name: The North Pole
+parent: the-seas
+site: camp
+description: A camp on ice that drifts over four kilometres of water. Every way out of it is south.
+ground: pack-ice
+origin:
+  x: 8
+  y: 0

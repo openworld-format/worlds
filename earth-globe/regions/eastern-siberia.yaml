@@ -1,0 +1,20 @@
+id: eastern-siberia
+type: location
+name: Eastern Siberia
+parent: asia
+ground: taiga
+terrain:
+  m: mountains
+  s: steppe
+  u: tundra
+origin:
+  x: 57
+  y: 4
+shape: |2
+               u
+  >u           u
+   u          uu
+  >uu         .um
+   ..        ...
+  > ..       s..
+   sss       s..

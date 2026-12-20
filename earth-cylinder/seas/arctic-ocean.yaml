@@ -1,0 +1,18 @@
+id: arctic-ocean
+type: location
+name: The Arctic Ocean
+parent: the-seas
+ground: coast
+terrain:
+  "~": ocean
+origin:
+  x: 35
+  y: 0
+shape: |
+  .~~~~~~. .~~~~~~..~~~~~.... ......~~~~~~~~~~~~~~~~~~~~~~~... .. .. ..
+  >.~~~~~~......~~. ......        . ............~~~......~.. .  .  ..  ....
+                ....                        .  ..~.     ..      .. .    .~.
+  >                                                                  .
+                                                                  ....
+  >                                                                ...
+                                                                     .

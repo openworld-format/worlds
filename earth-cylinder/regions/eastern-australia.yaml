@@ -1,0 +1,22 @@
+id: eastern-australia
+type: location
+name: Eastern Australia
+parent: oceania
+ground: forest
+terrain:
+  d: desert
+  n: hills
+  v: savanna
+origin:
+  x: 69
+  y: 23
+shape: |
+  >v
+   vv
+  >ddvn
+   d..n
+  >dd.n.
+   ...
+  > ..n
+
+  >   .

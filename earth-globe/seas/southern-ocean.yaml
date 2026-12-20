@@ -1,0 +1,20 @@
+id: southern-ocean
+type: location
+name: The Southern Ocean
+parent: the-seas
+ground: ocean
+terrain:
+  "-": coast
+  i: pack-ice
+origin:
+  x: 12
+  y: 38
+shape: |2
+     ...             ...             ...             ...             ...
+  >.......-        -.......        ........        ........        ........
+  ........        -.......        ........        ...---..        ........
+  >...ii..         ...ii..         ...ii--         .--  --         .--ii..
+   iiiiii          iiiiii          iii             i               i iiii
+  > ii  i           iiii            i                                 iii
+    i                ii                                               ii
+  >                  ii                                               ii

@@ -1,0 +1,19 @@
+id: eastern-brazil
+type: location
+name: Eastern Brazil
+parent: south-america
+ground: savanna
+terrain:
+  g: grassland
+  n: hills
+origin:
+  x: 27
+  y: 21
+shape: |
+  >  ..
+     ..
+  >  ..
+  ..nn
+  >.n .
+   gg
+  >gg

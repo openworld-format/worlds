@@ -7,6 +7,8 @@ Worlds for tabletop role-playing games, written in the [OpenWorld Format](https:
 | World | What it is | Licence |
 |---|---|---|
 | [The Five Stations](five-stations) · [open it](https://openworld.observer/world?from=https://github.com/openworld-format/worlds/blob/main/five-stations/five-stations.owf#anchor-hub) | Five space stations, light years apart, each with a plan of its own and a portal to each of the others. A small example of places that are connected but not next to each other. | CC BY 4.0 |
+| [The Earth, as a globe](earth-globe) · [open it](https://openworld.observer/world?from=https://github.com/openworld-format/worlds/blob/main/earth-globe/earth-globe.owf) | The whole Earth on 2,562 cells: a sphere of hexagons and 12 pentagons, two of them the poles. 67 regions and seas, 30 cities and other places. | CC BY 4.0 |
+| [The Earth, as a cylinder](earth-cylinder) · [open it](https://openworld.observer/world?from=https://github.com/openworld-format/worlds/blob/main/earth-cylinder/earth-cylinder.owf) | The Earth without its poles, 80 hexes round: going east from Japan, you come to America. 66 regions and seas, 28 cities. | CC BY 4.0 |
 
 Two larger examples are kept with the [specification](https://github.com/openworld-format/spec/tree/main/examples):
 

@@ -1,0 +1,10 @@
+id: black-sea
+type: location
+name: The Black Sea
+parent: the-seas
+ground: coast
+origin:
+  x: 46
+  y: 9
+shape: |
+  >..

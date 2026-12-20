@@ -1,0 +1,5 @@
+id: antarctica
+type: location
+name: Antarctica
+parent: earth
+group: true

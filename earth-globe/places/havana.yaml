@@ -1,0 +1,10 @@
+id: havana
+type: location
+name: Havana
+parent: north-america
+site: port
+description: The key to the Gulf, behind its fortresses.
+ground: savanna
+origin:
+  x: 22
+  y: 19

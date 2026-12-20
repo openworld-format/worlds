@@ -1,0 +1,18 @@
+id: western-siberia
+type: location
+name: Western Siberia
+parent: asia
+ground: taiga
+terrain:
+  a: marsh
+  m: mountains
+  u: tundra
+origin:
+  x: 55
+  y: 6
+shape: |2
+   uu
+  >mu
+  m..
+  >aa.
+  ...

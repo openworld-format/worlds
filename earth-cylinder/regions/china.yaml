@@ -1,0 +1,22 @@
+id: china
+type: location
+name: Eastern China
+parent: asia
+ground: forest
+terrain:
+  d: desert
+  f: farmland
+  n: hills
+  v: savanna
+origin:
+  x: 62
+  y: 7
+shape: |
+  >    ..
+      ....
+  > d. ..
+   ..ff
+  >..ff
+   ..ff
+  >.nnn
+    v

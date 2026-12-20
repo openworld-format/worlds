@@ -1,0 +1,22 @@
+id: arctic-ocean
+type: location
+name: The Arctic Ocean
+parent: the-seas
+ground: coast
+terrain:
+  "~": ocean
+  i: pack-ice
+origin:
+  x: 39
+  y: 1
+shape: |
+  >i               i               i               i               i
+  ii              ii              ii              ii              ii
+  >ii             ~ii             .ii             ~ii             .
+  .~~            ~~~.             .~~            ~~~~            .
+  >.~.           .~..             ...~           ...~.            ...
+  .~.            ..                 ..           . ..               .
+  >                                                                . .
+                                                                 ..
+  >                                                               .
+                                                                  .

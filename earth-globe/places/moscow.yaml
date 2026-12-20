@@ -1,0 +1,10 @@
+id: moscow
+type: location
+name: Moscow
+parent: europe
+site: city
+description: Ring within ring of walls, around the Kremlin.
+ground: farmland
+origin:
+  x: 51
+  y: 9

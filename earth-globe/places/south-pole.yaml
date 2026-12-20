@@ -1,0 +1,10 @@
+id: south-pole
+type: location
+name: The South Pole
+parent: antarctica
+site: camp
+description: A camp on three kilometres of ice. Every way out of it is north.
+ground: snow
+origin:
+  x: 16
+  y: 48

@@ -1,0 +1,26 @@
+id: western-europe
+type: location
+name: Western Europe
+parent: europe
+ground: farmland
+terrain:
+  j: jungle
+  m: mountains
+origin:
+  x: 27
+  y: 6
+shape: |2
+                ..
+  >            ....
+               .m
+  >
+
+  >
+
+  >
+
+  >
+
+  >
+
+  >j

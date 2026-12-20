@@ -1,0 +1,10 @@
+id: cusco
+type: location
+name: Cusco
+parent: south-america
+site: ruin
+description: The navel of the Inca world.
+ground: mountains
+origin:
+  x: 23
+  y: 23

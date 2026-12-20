@@ -1,0 +1,18 @@
+id: scandinavia
+type: location
+name: Scandinavia
+parent: europe
+ground: taiga
+terrain:
+  m: mountains
+  u: tundra
+origin:
+  x: 41
+  y: 0
+shape: |2
+    u
+  >
+     muu
+  > mm..
+  mm. ..
+  > .

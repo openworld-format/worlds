@@ -1,0 +1,9 @@
+id: earth
+type: location
+name: The Earth
+description: The whole world but its poles, from the Arctic Ocean to the Southern one. A cell is 500 km wide at the equator, and less the further one goes from it.
+bounded: false
+surface:
+  form: cylinder
+  width: 80
+entry: istanbul

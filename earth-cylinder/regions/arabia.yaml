@@ -1,0 +1,16 @@
+id: arabia
+type: location
+name: Arabia
+parent: asia
+ground: desert
+terrain:
+  v: savanna
+origin:
+  x: 48
+  y: 12
+shape: |
+  ..
+  >...
+   ...v
+  > ...
+    v

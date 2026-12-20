@@ -1,0 +1,13 @@
+id: new-guinea
+type: location
+name: New Guinea
+parent: oceania
+ground: mountains
+terrain:
+  j: jungle
+origin:
+  x: 70
+  y: 25
+shape: |
+  >..
+   j.

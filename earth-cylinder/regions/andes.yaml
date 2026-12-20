@@ -1,0 +1,18 @@
+id: andes
+type: location
+name: The High Andes
+parent: south-america
+ground: mountains
+terrain:
+  j: jungle
+  v: savanna
+origin:
+  x: 22
+  y: 20
+shape: |
+  .
+  >.j
+  ..
+  >. v
+    .vv
+  >  .v

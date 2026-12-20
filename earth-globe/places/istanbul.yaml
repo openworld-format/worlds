@@ -1,0 +1,10 @@
+id: istanbul
+type: location
+name: Istanbul
+parent: asia
+site: port
+description: It stands on two continents and watches the strait between two seas.
+ground: heath
+origin:
+  x: 44
+  y: 13

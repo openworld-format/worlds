@@ -1,0 +1,10 @@
+id: london
+type: location
+name: London
+parent: europe
+site: city
+description: The great port on the Thames.
+ground: farmland
+origin:
+  x: 39
+  y: 11

@@ -1,0 +1,9 @@
+id: earth
+type: location
+name: The Earth
+description: The whole world, poles included. A cell is about 480 km wide everywhere.
+bounded: false
+surface:
+  form: sphere
+  divisions: 16
+entry: istanbul

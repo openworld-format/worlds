@@ -1,0 +1,17 @@
+id: american-east
+type: location
+name: The American East
+parent: north-america
+ground: farmland
+terrain:
+  w: forest
+  n: hills
+origin:
+  x: 20
+  y: 12
+shape: |2
+    .
+  > ..
+   ..n
+  >wnn
+   ww

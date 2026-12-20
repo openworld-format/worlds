@@ -1,0 +1,10 @@
+id: mecca
+type: location
+name: Mecca
+parent: asia
+site: city
+description: The holy city in its dry valley.
+ground: desert
+origin:
+  x: 49
+  y: 18

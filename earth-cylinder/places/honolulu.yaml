@@ -1,0 +1,10 @@
+id: honolulu
+type: location
+name: Honolulu
+parent: oceania
+site: port
+description: The only roof for weeks of sailing in any direction.
+ground: jungle
+origin:
+  x: 4
+  y: 15

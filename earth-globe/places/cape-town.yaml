@@ -1,0 +1,10 @@
+id: cape-town
+type: location
+name: Cape Town
+parent: africa
+site: port
+description: The last harbour before the two oceans meet.
+ground: grassland
+origin:
+  x: 45
+  y: 32

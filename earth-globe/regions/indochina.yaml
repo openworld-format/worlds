@@ -1,0 +1,15 @@
+id: indochina
+type: location
+name: Indochina
+parent: asia
+ground: jungle
+terrain:
+  v: savanna
+origin:
+  x: 61
+  y: 18
+shape: |
+  vv.
+  >...
+    ..
+  >  .

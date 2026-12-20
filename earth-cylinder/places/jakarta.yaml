@@ -1,0 +1,10 @@
+id: jakarta
+type: location
+name: Jakarta
+parent: asia
+site: port
+description: The harbour of the spice islands.
+ground: jungle
+origin:
+  x: 62
+  y: 21

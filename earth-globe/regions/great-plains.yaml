@@ -1,0 +1,19 @@
+id: great-plains
+type: location
+name: The Great Plains
+parent: north-america
+ground: forest
+terrain:
+  f: farmland
+  m: mountains
+  s: steppe
+origin:
+  x: 18
+  y: 11
+shape: |
+  > s.
+   sff
+  >msf
+  ms.
+  >..
+   ..

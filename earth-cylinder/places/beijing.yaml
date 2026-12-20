@@ -1,0 +1,10 @@
+id: beijing
+type: location
+name: Beijing
+parent: asia
+site: city
+description: The northern capital, square within square.
+ground: forest
+origin:
+  x: 65
+  y: 9

@@ -1,0 +1,15 @@
+id: sahel
+type: location
+name: The Sahel
+parent: africa
+ground: desert
+terrain:
+  v: savanna
+origin:
+  x: 37
+  y: 18
+shape: |2
+   ..      ...
+  >... ........
+   . ...vvvvvv
+  > vv   vvvvv

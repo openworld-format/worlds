@@ -1,0 +1,14 @@
+id: east-africa
+type: location
+name: East Africa
+parent: africa
+ground: savanna
+origin:
+  x: 47
+  y: 23
+shape: |
+  >.
+  . .
+  >..
+  ..
+  >.

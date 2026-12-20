@@ -1,0 +1,5 @@
+id: north-america
+type: location
+name: North America
+parent: earth
+group: true

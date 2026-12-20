@@ -1,0 +1,18 @@
+id: central-asia
+type: location
+name: Central Asia
+parent: asia
+ground: steppe
+terrain:
+  d: desert
+  g: grassland
+  m: mountains
+origin:
+  x: 50
+  y: 6
+shape: |2
+      ..
+  >........
+    ......
+  > dddgmm
+     d m

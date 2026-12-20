@@ -1,0 +1,10 @@
+id: samarkand
+type: location
+name: Samarkand
+parent: asia
+site: city
+description: Blue domes halfway along the Silk Road.
+ground: desert
+origin:
+  x: 54
+  y: 10

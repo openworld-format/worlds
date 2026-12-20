@@ -1,0 +1,5 @@
+id: asia
+type: location
+name: Asia
+parent: earth
+group: true
