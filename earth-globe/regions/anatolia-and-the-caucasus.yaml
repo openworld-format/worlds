@@ -1,0 +1,13 @@
+id: anatolia-and-the-caucasus
+type: location
+name: Anatolia and the Caucasus
+parent: asia
+ground: heath
+terrain:
+  m: mountains
+origin:
+  x: 45
+  y: 12
+shape: |2
+       .
+  >.   ..m

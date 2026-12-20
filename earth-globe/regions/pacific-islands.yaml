@@ -1,0 +1,13 @@
+id: pacific-islands
+type: location
+name: The Pacific Islands
+parent: oceania
+ground: jungle
+origin:
+  x: 77
+  y: 27
+shape: |
+  >    .
+
+  >  .      .
+  .

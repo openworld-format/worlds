@@ -1,0 +1,16 @@
+id: eastern-europe
+type: location
+name: Eastern Europe
+parent: europe
+ground: farmland
+terrain:
+  n: hills
+  t: taiga
+origin:
+  x: 43
+  y: 5
+shape: |
+  > tt
+  ....
+  >.....
+   nn..

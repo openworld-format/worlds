@@ -1,0 +1,5 @@
+id: africa
+type: location
+name: Africa
+parent: earth
+group: true

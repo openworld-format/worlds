@@ -1,0 +1,11 @@
+id: british-isles
+type: location
+name: The British Isles
+parent: europe
+ground: heath
+origin:
+  x: 38
+  y: 5
+shape: |
+  >.
+  .

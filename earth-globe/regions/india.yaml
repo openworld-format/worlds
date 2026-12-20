@@ -1,0 +1,23 @@
+id: india
+type: location
+name: The Indian Subcontinent
+parent: asia
+ground: savanna
+terrain:
+  d: desert
+  f: farmland
+  g: grassland
+  j: jungle
+  m: mountains
+origin:
+  x: 54
+  y: 15
+shape: |
+  >  m
+    gm
+  >gdf mmm
+    gfff.
+  >  ...
+     .
+  >   .
+      j

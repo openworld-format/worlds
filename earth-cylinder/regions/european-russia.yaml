@@ -1,0 +1,22 @@
+id: european-russia
+type: location
+name: European Russia
+parent: europe
+ground: taiga
+terrain:
+  f: farmland
+  m: mountains
+  s: steppe
+  u: tundra
+origin:
+  x: 46
+  y: 1
+shape: |
+  >     u
+   u
+  >......m
+   ......
+  >. ....m
+   ffsssm
+  >  ss
+    fss

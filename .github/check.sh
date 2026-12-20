@@ -2,6 +2,7 @@
 # Checks each world, one folder per world:
 #   <name>/<name>.owf is there and valid, <name>/LICENSE.md is there, and when the folder also has
 #   the world as YAML, the .owf file is the one made from it.
+# And that worlds.json lists them all, with the table in README.md made from it (list.mjs).
 # Run it from the repository's root, with openworld-validator installed.
 failed=0
 tmp=$(mktemp -d)
@@ -21,4 +22,5 @@ for dir in */; do
     fi
   fi
 done
+node .github/list.mjs --check || failed=1
 exit $failed

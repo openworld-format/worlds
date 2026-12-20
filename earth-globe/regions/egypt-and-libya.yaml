@@ -1,0 +1,14 @@
+id: egypt-and-libya
+type: location
+name: Egypt and Libya
+parent: africa
+ground: desert
+terrain:
+  h: heath
+origin:
+  x: 42
+  y: 16
+shape: |
+  h.....
+  >......
+   ...

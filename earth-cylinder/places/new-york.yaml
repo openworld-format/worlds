@@ -1,0 +1,10 @@
+id: new-york
+type: location
+name: New York
+parent: north-america
+site: port
+description: An island that grew upwards.
+ground: hills
+origin:
+  x: 23
+  y: 9

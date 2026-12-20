@@ -1,0 +1,19 @@
+id: eastern-canada
+type: location
+name: Eastern Canada
+parent: north-america
+ground: forest
+terrain:
+  f: farmland
+  a: marsh
+  t: taiga
+  u: tundra
+origin:
+  x: 18
+  y: 4
+shape: |2
+       u
+  >t   uuuu
+   aaa tttt
+  >.........
+     f.. .

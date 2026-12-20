@@ -1,0 +1,18 @@
+id: mexico
+type: location
+name: Mexico
+parent: north-america
+ground: mountains
+terrain:
+  d: desert
+  w: forest
+  v: savanna
+origin:
+  x: 13
+  y: 15
+shape: |
+  >dd d
+    d..w
+  >   ..w
+      ..
+  >    v  v

@@ -1,0 +1,15 @@
+id: western-europe
+type: location
+name: Western Europe
+parent: europe
+ground: farmland
+terrain:
+  h: heath
+  m: mountains
+origin:
+  x: 40
+  y: 11
+shape: |
+  >..
+  .m
+  >h

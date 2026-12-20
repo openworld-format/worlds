@@ -1,0 +1,10 @@
+id: cairo
+type: location
+name: Cairo
+parent: africa
+site: city
+description: The Nile on one side, the desert and its pyramids on the other.
+ground: farmland
+origin:
+  x: 46
+  y: 15

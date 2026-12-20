@@ -1,0 +1,5 @@
+id: the-seas
+type: location
+name: The Seas
+parent: earth
+group: true

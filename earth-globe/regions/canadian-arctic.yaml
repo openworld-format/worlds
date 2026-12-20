@@ -1,0 +1,16 @@
+id: canadian-arctic
+type: location
+name: The Canadian Arctic
+parent: north-america
+ground: tundra
+terrain:
+  o: snow
+origin:
+  x: 8
+  y: 3
+shape: |
+  >               o
+                 .
+  >             .
+    .          ....
+  >..            . .

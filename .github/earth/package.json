@@ -1,0 +1,9 @@
+{
+  "name": "earth-worlds",
+  "private": true,
+  "description": "Makes the worlds earth-globe and earth-cylinder from public-domain coastlines",
+  "license": "CC-BY-4.0",
+  "type": "module",
+  "scripts": { "make": "node make.mjs" },
+  "dependencies": { "openworld-core": "^0.8.0", "topojson-client": "^3.1.0", "world-atlas": "^2.0.2", "yaml": "^2.9.1" }
+}

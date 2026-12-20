@@ -22,5 +22,5 @@ jobs:
         with:
           node-version: 24
       - name: The validator, at a fixed version
-        run: npm install -g --ignore-scripts openworld-validator@0.7.0
+        run: npm install -g --ignore-scripts openworld-validator@0.8.0
       - run: bash .github/check.sh

@@ -1,0 +1,16 @@
+id: alaska
+type: location
+name: Alaska
+parent: north-america
+ground: tundra
+terrain:
+  m: mountains
+  t: taiga
+origin:
+  x: 3
+  y: 2
+shape: |2
+   .....
+  >..mm.
+  ttmmmm
+  >      m

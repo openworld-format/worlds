@@ -1,0 +1,10 @@
+id: reykjavik
+type: location
+name: Reykjavik
+parent: europe
+site: port
+description: A harbour of painted houses between the lava and the sea.
+ground: tundra
+origin:
+  x: 35
+  y: 3

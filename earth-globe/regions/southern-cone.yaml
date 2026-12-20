@@ -1,0 +1,20 @@
+id: southern-cone
+type: location
+name: The Pampas and Chile
+parent: south-america
+ground: mountains
+terrain:
+  w: forest
+  g: grassland
+  v: savanna
+  s: steppe
+origin:
+  x: 24
+  y: 30
+shape: |2
+     v
+  >..wg
+   .wwg
+  > .s g
+    .ss
+  > ..

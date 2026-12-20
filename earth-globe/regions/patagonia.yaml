@@ -1,0 +1,15 @@
+id: patagonia
+type: location
+name: Patagonia
+parent: south-america
+ground: mountains
+terrain:
+  s: steppe
+origin:
+  x: 26
+  y: 35
+shape: |
+  > s
+  .s
+  >.
+   .

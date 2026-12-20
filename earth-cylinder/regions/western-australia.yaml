@@ -1,0 +1,17 @@
+id: western-australia
+type: location
+name: Western Australia
+parent: oceania
+ground: desert
+terrain:
+  w: forest
+  v: savanna
+origin:
+  x: 65
+  y: 24
+shape: |2
+    vvv
+  > ...
+  w....
+  >....
+   ww

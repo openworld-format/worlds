@@ -1,0 +1,1500 @@
+{
+  "format": "openworld",
+  "version": "0.14",
+  "world": {
+    "title": "The Earth, as a cylinder",
+    "description": "The Earth on a hex map that joins its left side to its right one: sail west from Lisbon for long enough and you come back from the east. The poles are left out, as in many strategy games.\n\nAn example of `surface: { form: cylinder }` in the OpenWorld Format. Coastlines are real, simplified to the size of a cell; regions, grounds and cities are chosen for play, not for geography lessons.",
+    "grid": {
+      "size": 500,
+      "unit": "km"
+    },
+    "orientation": {
+      "up": "n"
+    },
+    "kinds": {
+      "ocean": {
+        "name": "Ocean",
+        "moves": "swim",
+        "color": "#4b83bd",
+        "description": "Open sea, crossed by ship."
+      },
+      "coast": {
+        "name": "Coast",
+        "moves": "swim",
+        "color": "#8fc3e6",
+        "description": "Water in sight of land."
+      },
+      "pack-ice": {
+        "name": "Pack ice",
+        "moves": "difficult",
+        "color": "#d8ebf5",
+        "description": "Sea ice, broken and drifting."
+      },
+      "jungle": {
+        "name": "Jungle",
+        "moves": "difficult",
+        "color": "#2f7a3f"
+      },
+      "savanna": {
+        "name": "Savanna",
+        "moves": "open",
+        "color": "#c8c060"
+      },
+      "steppe": {
+        "name": "Steppe",
+        "moves": "open",
+        "color": "#cdd08c"
+      },
+      "taiga": {
+        "name": "Taiga",
+        "moves": "difficult",
+        "color": "#4d7a68"
+      },
+      "tundra": {
+        "name": "Tundra",
+        "moves": "difficult",
+        "color": "#b9bfa6"
+      }
+    }
+  },
+  "objects": [
+    {
+      "id": "africa",
+      "type": "location",
+      "name": "Africa",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "asia",
+      "type": "location",
+      "name": "Asia",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "europe",
+      "type": "location",
+      "name": "Europe",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "north-america",
+      "type": "location",
+      "name": "North America",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "oceania",
+      "type": "location",
+      "name": "Oceania",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "south-america",
+      "type": "location",
+      "name": "South America",
+      "parent": "earth",
+      "group": true
+    },
+    {
+      "id": "earth",
+      "type": "location",
+      "name": "The Earth",
+      "description": "The whole world but its poles, from the Arctic Ocean to the Southern one. A cell is 500 km wide at the equator, and less the further one goes from it.",
+      "bounded": false,
+      "surface": {
+        "form": "cylinder",
+        "width": 80
+      },
+      "entry": "istanbul"
+    },
+    {
+      "id": "bangkok",
+      "type": "location",
+      "name": "Bangkok",
+      "parent": "asia",
+      "site": "port",
+      "description": "A city of canals and gilded roofs.",
+      "ground": "jungle",
+      "origin": {
+        "x": 62,
+        "y": 16
+      }
+    },
+    {
+      "id": "beijing",
+      "type": "location",
+      "name": "Beijing",
+      "parent": "asia",
+      "site": "city",
+      "description": "The northern capital, square within square.",
+      "ground": "forest",
+      "origin": {
+        "x": 65,
+        "y": 9
+      }
+    },
+    {
+      "id": "buenos-aires",
+      "type": "location",
+      "name": "Buenos Aires",
+      "parent": "south-america",
+      "site": "port",
+      "description": "The wide river, then the grass without end.",
+      "ground": "steppe",
+      "origin": {
+        "x": 26,
+        "y": 29
+      }
+    },
+    {
+      "id": "cairo",
+      "type": "location",
+      "name": "Cairo",
+      "parent": "africa",
+      "site": "city",
+      "description": "The Nile on one side, the desert and its pyramids on the other.",
+      "ground": "desert",
+      "origin": {
+        "x": 46,
+        "y": 12
+      }
+    },
+    {
+      "id": "cape-town",
+      "type": "location",
+      "name": "Cape Town",
+      "parent": "africa",
+      "site": "port",
+      "description": "The last harbour before the two oceans meet.",
+      "ground": "grassland",
+      "origin": {
+        "x": 44,
+        "y": 28
+      }
+    },
+    {
+      "id": "cusco",
+      "type": "location",
+      "name": "Cusco",
+      "parent": "south-america",
+      "site": "ruin",
+      "description": "The navel of the Inca world.",
+      "ground": "mountains",
+      "origin": {
+        "x": 23,
+        "y": 23
+      }
+    },
+    {
+      "id": "delhi",
+      "type": "location",
+      "name": "Delhi",
+      "parent": "asia",
+      "site": "city",
+      "description": "Seven cities, one on top of the other.",
+      "ground": "mountains",
+      "origin": {
+        "x": 57,
+        "y": 12
+      }
+    },
+    {
+      "id": "havana",
+      "type": "location",
+      "name": "Havana",
+      "parent": "north-america",
+      "site": "port",
+      "description": "The key to the Gulf, behind its fortresses.",
+      "ground": "savanna",
+      "origin": {
+        "x": 22,
+        "y": 14
+      }
+    },
+    {
+      "id": "honolulu",
+      "type": "location",
+      "name": "Honolulu",
+      "parent": "oceania",
+      "site": "port",
+      "description": "The only roof for weeks of sailing in any direction.",
+      "ground": "jungle",
+      "origin": {
+        "x": 4,
+        "y": 15
+      }
+    },
+    {
+      "id": "istanbul",
+      "type": "location",
+      "name": "Istanbul",
+      "parent": "asia",
+      "site": "port",
+      "description": "It stands on two continents and watches the strait between two seas.",
+      "ground": "hills",
+      "origin": {
+        "x": 45,
+        "y": 9
+      }
+    },
+    {
+      "id": "jakarta",
+      "type": "location",
+      "name": "Jakarta",
+      "parent": "asia",
+      "site": "port",
+      "description": "The harbour of the spice islands.",
+      "ground": "jungle",
+      "origin": {
+        "x": 62,
+        "y": 21
+      }
+    },
+    {
+      "id": "lagos",
+      "type": "location",
+      "name": "Lagos",
+      "parent": "africa",
+      "site": "port",
+      "description": "Islands, lagoons and markets that never close.",
+      "ground": "jungle",
+      "origin": {
+        "x": 40,
+        "y": 18
+      }
+    },
+    {
+      "id": "lhasa",
+      "type": "location",
+      "name": "Lhasa",
+      "parent": "asia",
+      "site": "temple",
+      "description": "The palace of a thousand rooms, above the clouds.",
+      "ground": "mountains",
+      "origin": {
+        "x": 60,
+        "y": 12
+      }
+    },
+    {
+      "id": "london",
+      "type": "location",
+      "name": "London",
+      "parent": "europe",
+      "site": "city",
+      "description": "The great port on the Thames.",
+      "ground": "farmland",
+      "origin": {
+        "x": 39,
+        "y": 6
+      }
+    },
+    {
+      "id": "mecca",
+      "type": "location",
+      "name": "Mecca",
+      "parent": "asia",
+      "site": "city",
+      "description": "The holy city in its dry valley.",
+      "ground": "desert",
+      "origin": {
+        "x": 48,
+        "y": 14
+      }
+    },
+    {
+      "id": "mexico-city",
+      "type": "location",
+      "name": "Mexico City",
+      "parent": "north-america",
+      "site": "city",
+      "description": "Built on a lake, on top of Tenochtitlan.",
+      "ground": "mountains",
+      "origin": {
+        "x": 17,
+        "y": 15
+      }
+    },
+    {
+      "id": "moscow",
+      "type": "location",
+      "name": "Moscow",
+      "parent": "europe",
+      "site": "city",
+      "description": "Ring within ring of walls, around the Kremlin.",
+      "ground": "taiga",
+      "origin": {
+        "x": 47,
+        "y": 5
+      }
+    },
+    {
+      "id": "nairobi",
+      "type": "location",
+      "name": "Nairobi",
+      "parent": "africa",
+      "site": "city",
+      "description": "A cool high plain, with the savanna at its gates.",
+      "ground": "savanna",
+      "origin": {
+        "x": 48,
+        "y": 20
+      }
+    },
+    {
+      "id": "new-york",
+      "type": "location",
+      "name": "New York",
+      "parent": "north-america",
+      "site": "port",
+      "description": "An island that grew upwards.",
+      "ground": "hills",
+      "origin": {
+        "x": 23,
+        "y": 9
+      }
+    },
+    {
+      "id": "reykjavik",
+      "type": "location",
+      "name": "Reykjavik",
+      "parent": "europe",
+      "site": "port",
+      "description": "A harbour of painted houses between the lava and the sea.",
+      "ground": "tundra",
+      "origin": {
+        "x": 35,
+        "y": 3
+      }
+    },
+    {
+      "id": "rio-de-janeiro",
+      "type": "location",
+      "name": "Rio de Janeiro",
+      "parent": "south-america",
+      "site": "port",
+      "description": "Granite peaks straight out of the bay.",
+      "ground": "hills",
+      "origin": {
+        "x": 29,
+        "y": 25
+      }
+    },
+    {
+      "id": "rome",
+      "type": "location",
+      "name": "Rome",
+      "parent": "europe",
+      "site": "city",
+      "description": "The city on seven hills, built over its own ruins.",
+      "ground": "heath",
+      "origin": {
+        "x": 42,
+        "y": 9
+      }
+    },
+    {
+      "id": "samarkand",
+      "type": "location",
+      "name": "Samarkand",
+      "parent": "asia",
+      "site": "city",
+      "description": "Blue domes halfway along the Silk Road.",
+      "ground": "desert",
+      "origin": {
+        "x": 54,
+        "y": 10
+      }
+    },
+    {
+      "id": "san-francisco",
+      "type": "location",
+      "name": "San Francisco",
+      "parent": "north-america",
+      "site": "port",
+      "description": "Hills, fog and a golden gate.",
+      "ground": "forest",
+      "origin": {
+        "x": 13,
+        "y": 10
+      }
+    },
+    {
+      "id": "sydney",
+      "type": "location",
+      "name": "Sydney",
+      "parent": "oceania",
+      "site": "port",
+      "description": "A harbour with a hundred coves.",
+      "ground": "hills",
+      "origin": {
+        "x": 73,
+        "y": 28
+      }
+    },
+    {
+      "id": "timbuktu",
+      "type": "location",
+      "name": "Timbuktu",
+      "parent": "africa",
+      "site": "town",
+      "description": "Where the caravans of the Sahara meet the boats of the Niger.",
+      "ground": "desert",
+      "origin": {
+        "x": 38,
+        "y": 15
+      }
+    },
+    {
+      "id": "tokyo",
+      "type": "location",
+      "name": "Tokyo",
+      "parent": "asia",
+      "site": "city",
+      "description": "Once the fishing village of Edo.",
+      "ground": "hills",
+      "origin": {
+        "x": 70,
+        "y": 11
+      }
+    },
+    {
+      "id": "ushuaia",
+      "type": "location",
+      "name": "Ushuaia",
+      "parent": "south-america",
+      "site": "port",
+      "description": "The town at the end of the world.",
+      "ground": "mountains",
+      "origin": {
+        "x": 23,
+        "y": 33
+      }
+    },
+    {
+      "id": "alaska",
+      "type": "location",
+      "name": "Alaska",
+      "parent": "north-america",
+      "ground": "tundra",
+      "terrain": {
+        "m": "mountains",
+        "t": "taiga"
+      },
+      "origin": {
+        "x": 3,
+        "y": 2
+      },
+      "shape": " .....\n>..mm.\nttmmmm\n>      m\n"
+    },
+    {
+      "id": "amazonia",
+      "type": "location",
+      "name": "Amazonia",
+      "parent": "south-america",
+      "ground": "jungle",
+      "terrain": {
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 24,
+        "y": 19
+      },
+      "shape": "> .\n ....v\n>.....\n.....v\n> vvvv\n"
+    },
+    {
+      "id": "american-east",
+      "type": "location",
+      "name": "The American East",
+      "parent": "north-america",
+      "ground": "farmland",
+      "terrain": {
+        "w": "forest",
+        "n": "hills"
+      },
+      "origin": {
+        "x": 19,
+        "y": 8
+      },
+      "shape": " .   w\n>...n\n .nn\n>wnw\n  w\n"
+    },
+    {
+      "id": "american-west",
+      "type": "location",
+      "name": "The American West",
+      "parent": "north-america",
+      "ground": "mountains",
+      "terrain": {
+        "d": "desert",
+        "w": "forest",
+        "s": "steppe"
+      },
+      "origin": {
+        "x": 12,
+        "y": 8
+      },
+      "shape": "ww..s\n>ww..\n  w..\n> dd.\n"
+    },
+    {
+      "id": "anatolia-and-the-caucasus",
+      "type": "location",
+      "name": "Anatolia and the Caucasus",
+      "parent": "asia",
+      "ground": "heath",
+      "terrain": {
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 46,
+        "y": 9
+      },
+      "shape": ">  mm\n....\n"
+    },
+    {
+      "id": "andes",
+      "type": "location",
+      "name": "The High Andes",
+      "parent": "south-america",
+      "ground": "mountains",
+      "terrain": {
+        "j": "jungle",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 22,
+        "y": 20
+      },
+      "shape": ".\n>.j\n..\n>. v\n  .vv\n>  .v\n"
+    },
+    {
+      "id": "arabia",
+      "type": "location",
+      "name": "Arabia",
+      "parent": "asia",
+      "ground": "desert",
+      "terrain": {
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 48,
+        "y": 12
+      },
+      "shape": "..\n>...\n ...v\n> ...\n  v\n"
+    },
+    {
+      "id": "british-isles",
+      "type": "location",
+      "name": "The British Isles",
+      "parent": "europe",
+      "ground": "heath",
+      "origin": {
+        "x": 38,
+        "y": 5
+      },
+      "shape": ">.\n.\n"
+    },
+    {
+      "id": "canadian-arctic",
+      "type": "location",
+      "name": "The Canadian Arctic",
+      "parent": "north-america",
+      "ground": "tundra",
+      "origin": {
+        "x": 8,
+        "y": 0
+      },
+      "shape": "       .  .  .\n>    . .. ..  ..\n   ......  . ....\n>.............  ..\n"
+    },
+    {
+      "id": "central-america",
+      "type": "location",
+      "name": "Central America and the Antilles",
+      "parent": "north-america",
+      "ground": "jungle",
+      "origin": {
+        "x": 20,
+        "y": 15
+      },
+      "shape": ">   .\n.\n>.\n"
+    },
+    {
+      "id": "central-asia",
+      "type": "location",
+      "name": "Central Asia",
+      "parent": "asia",
+      "ground": "steppe",
+      "terrain": {
+        "d": "desert",
+        "g": "grassland",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 50,
+        "y": 6
+      },
+      "shape": "    ..\n>........\n  ......\n> dddgmm\n   d m\n"
+    },
+    {
+      "id": "china",
+      "type": "location",
+      "name": "Eastern China",
+      "parent": "asia",
+      "ground": "forest",
+      "terrain": {
+        "d": "desert",
+        "f": "farmland",
+        "n": "hills",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 62,
+        "y": 7
+      },
+      "shape": ">    ..\n    ....\n> d. ..\n ..ff\n>..ff\n ..ff\n>.nnn\n  v\n"
+    },
+    {
+      "id": "congo-basin",
+      "type": "location",
+      "name": "The Congo Basin",
+      "parent": "africa",
+      "ground": "jungle",
+      "terrain": {
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 42,
+        "y": 18
+      },
+      "shape": "vvvv\n>....\n.....\n>....\n   vv\n"
+    },
+    {
+      "id": "east-africa",
+      "type": "location",
+      "name": "East Africa",
+      "parent": "africa",
+      "ground": "savanna",
+      "origin": {
+        "x": 46,
+        "y": 19
+      },
+      "shape": ">..\n .\n>..\n ..\n"
+    },
+    {
+      "id": "eastern-australia",
+      "type": "location",
+      "name": "Eastern Australia",
+      "parent": "oceania",
+      "ground": "forest",
+      "terrain": {
+        "d": "desert",
+        "n": "hills",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 69,
+        "y": 23
+      },
+      "shape": ">v\n vv\n>ddvn\n d..n\n>dd.n.\n ...\n> ..n\n\n>   .\n"
+    },
+    {
+      "id": "eastern-brazil",
+      "type": "location",
+      "name": "Eastern Brazil",
+      "parent": "south-america",
+      "ground": "savanna",
+      "terrain": {
+        "g": "grassland",
+        "n": "hills"
+      },
+      "origin": {
+        "x": 27,
+        "y": 21
+      },
+      "shape": ">  ..\n   ..\n>  ..\n..nn\n>.n .\n gg\n>gg\n"
+    },
+    {
+      "id": "eastern-canada",
+      "type": "location",
+      "name": "Eastern Canada",
+      "parent": "north-america",
+      "ground": "forest",
+      "terrain": {
+        "f": "farmland",
+        "a": "marsh",
+        "t": "taiga",
+        "u": "tundra"
+      },
+      "origin": {
+        "x": 18,
+        "y": 4
+      },
+      "shape": "     u\n>t   uuuu\n aaa tttt\n>.........\n   f.. .\n"
+    },
+    {
+      "id": "eastern-europe",
+      "type": "location",
+      "name": "Eastern Europe",
+      "parent": "europe",
+      "ground": "farmland",
+      "terrain": {
+        "n": "hills",
+        "t": "taiga"
+      },
+      "origin": {
+        "x": 43,
+        "y": 5
+      },
+      "shape": "> tt\n....\n>.....\n nn..\n"
+    },
+    {
+      "id": "eastern-siberia",
+      "type": "location",
+      "name": "Eastern Siberia",
+      "parent": "asia",
+      "ground": "tundra",
+      "terrain": {
+        "w": "forest",
+        "m": "mountains",
+        "s": "steppe",
+        "t": "taiga"
+      },
+      "origin": {
+        "x": 59,
+        "y": 0
+      },
+      "shape": "   .\n>....... .\n .......mm\n>.......mm\n ttttttttt\n>ttttttttt\n ssssssttt\n>    ssw\n"
+    },
+    {
+      "id": "egypt-and-libya",
+      "type": "location",
+      "name": "Egypt and Libya",
+      "parent": "africa",
+      "ground": "desert",
+      "origin": {
+        "x": 42,
+        "y": 12
+      },
+      "shape": ".... .\n>.....\n  ....\n"
+    },
+    {
+      "id": "european-russia",
+      "type": "location",
+      "name": "European Russia",
+      "parent": "europe",
+      "ground": "taiga",
+      "terrain": {
+        "f": "farmland",
+        "m": "mountains",
+        "s": "steppe",
+        "u": "tundra"
+      },
+      "origin": {
+        "x": 46,
+        "y": 1
+      },
+      "shape": ">     u\n u\n>......m\n ......\n>. ....m\n ffsssm\n>  ss\n  fss\n"
+    },
+    {
+      "id": "great-plains",
+      "type": "location",
+      "name": "The Great Plains",
+      "parent": "north-america",
+      "ground": "steppe",
+      "terrain": {
+        "f": "farmland",
+        "w": "forest",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 16,
+        "y": 8
+      },
+      "shape": " .ff\n>..f\n .ff\n>m.w\n www\n"
+    },
+    {
+      "id": "greenland",
+      "type": "location",
+      "name": "Greenland",
+      "parent": "north-america",
+      "ground": "snow",
+      "terrain": {
+        "u": "tundra"
+      },
+      "origin": {
+        "x": 24,
+        "y": 0
+      },
+      "shape": "...........\n>   ........\n    ......\n>    ...\n     uu\n"
+    },
+    {
+      "id": "horn-of-africa",
+      "type": "location",
+      "name": "The Horn of Africa",
+      "parent": "africa",
+      "ground": "savanna",
+      "terrain": {
+        "a": "marsh",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 46,
+        "y": 16
+      },
+      "shape": "  m\n>.mm .\na.m..\n>  ..\n"
+    },
+    {
+      "id": "iberia",
+      "type": "location",
+      "name": "Iberia",
+      "parent": "europe",
+      "ground": "heath",
+      "origin": {
+        "x": 38,
+        "y": 9
+      },
+      "shape": ">..\n..\n"
+    },
+    {
+      "id": "india",
+      "type": "location",
+      "name": "The Indian Subcontinent",
+      "parent": "asia",
+      "ground": "farmland",
+      "terrain": {
+        "d": "desert",
+        "g": "grassland",
+        "j": "jungle",
+        "m": "mountains",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 53,
+        "y": 11
+      },
+      "shape": ">  mm\n  gg\n>ggd..mmm\n  v....v\n>   vv\n    v\n>   v\n    j\n"
+    },
+    {
+      "id": "indochina",
+      "type": "location",
+      "name": "Indochina",
+      "parent": "asia",
+      "ground": "jungle",
+      "terrain": {
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 60,
+        "y": 14
+      },
+      "shape": " v v\n>...\n   .\n>   .\n"
+    },
+    {
+      "id": "italy-and-the-balkans",
+      "type": "location",
+      "name": "Italy and the Balkans",
+      "parent": "europe",
+      "ground": "mountains",
+      "terrain": {
+        "f": "farmland",
+        "h": "heath",
+        "n": "hills"
+      },
+      "origin": {
+        "x": 42,
+        "y": 8
+      },
+      "shape": ".f\n> hn\n"
+    },
+    {
+      "id": "japan-and-korea",
+      "type": "location",
+      "name": "Japan and Korea",
+      "parent": "asia",
+      "ground": "forest",
+      "origin": {
+        "x": 68,
+        "y": 9
+      },
+      "shape": ">   .\n.\n"
+    },
+    {
+      "id": "madagascar",
+      "type": "location",
+      "name": "Madagascar",
+      "parent": "africa",
+      "ground": "savanna",
+      "terrain": {
+        "g": "grassland"
+      },
+      "origin": {
+        "x": 49,
+        "y": 24
+      },
+      "shape": " .\n>.\n g\n"
+    },
+    {
+      "id": "maghreb",
+      "type": "location",
+      "name": "The Maghreb",
+      "parent": "africa",
+      "ground": "desert",
+      "terrain": {
+        "h": "heath",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 36,
+        "y": 11
+      },
+      "shape": ">  mmmh\n  m...\n>......\n.   ..\n"
+    },
+    {
+      "id": "malay-archipelago",
+      "type": "location",
+      "name": "The Malay Archipelago",
+      "parent": "asia",
+      "ground": "jungle",
+      "origin": {
+        "x": 61,
+        "y": 18
+      },
+      "shape": "      .\n>.  ..\n . ..\n"
+    },
+    {
+      "id": "mesopotamia",
+      "type": "location",
+      "name": "The Levant and Mesopotamia",
+      "parent": "asia",
+      "ground": "heath",
+      "terrain": {
+        "d": "desert",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 47,
+        "y": 11
+      },
+      "shape": ">..m\n   d\n"
+    },
+    {
+      "id": "mexico",
+      "type": "location",
+      "name": "Mexico",
+      "parent": "north-america",
+      "ground": "mountains",
+      "terrain": {
+        "d": "desert",
+        "w": "forest",
+        "j": "jungle",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 15,
+        "y": 12
+      },
+      "shape": "dw\n>..w\n  .\n> v  j\n"
+    },
+    {
+      "id": "mongolia",
+      "type": "location",
+      "name": "Mongolia",
+      "parent": "asia",
+      "ground": "steppe",
+      "terrain": {
+        "d": "desert",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 59,
+        "y": 7
+      },
+      "shape": ">mmm.\n ......\n>   d\n"
+    },
+    {
+      "id": "new-guinea",
+      "type": "location",
+      "name": "New Guinea",
+      "parent": "oceania",
+      "ground": "mountains",
+      "terrain": {
+        "j": "jungle"
+      },
+      "origin": {
+        "x": 70,
+        "y": 21
+      },
+      "shape": ">..\n j\n"
+    },
+    {
+      "id": "new-zealand",
+      "type": "location",
+      "name": "New Zealand",
+      "parent": "oceania",
+      "ground": "forest",
+      "terrain": {
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 77,
+        "y": 30
+      },
+      "shape": " .\n>m\n"
+    },
+    {
+      "id": "orinoco",
+      "type": "location",
+      "name": "The Orinoco and the Guianas",
+      "parent": "south-america",
+      "ground": "jungle",
+      "terrain": {
+        "m": "mountains",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 22,
+        "y": 17
+      },
+      "shape": "> v\n mvvv\n>m.. .\n ..\n"
+    },
+    {
+      "id": "pacific-islands",
+      "type": "location",
+      "name": "The Pacific Islands",
+      "parent": "oceania",
+      "ground": "jungle",
+      "origin": {
+        "x": 76,
+        "y": 23
+      },
+      "shape": ">     .\n   .      .\n>.\n"
+    },
+    {
+      "id": "patagonia",
+      "type": "location",
+      "name": "Patagonia",
+      "parent": "south-america",
+      "ground": "mountains",
+      "terrain": {
+        "s": "steppe"
+      },
+      "origin": {
+        "x": 23,
+        "y": 30
+      },
+      "shape": " .s\n>.s\n..\n"
+    },
+    {
+      "id": "persia",
+      "type": "location",
+      "name": "Persia and the Hindu Kush",
+      "parent": "asia",
+      "ground": "desert",
+      "terrain": {
+        "g": "grassland",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 50,
+        "y": 10
+      },
+      "shape": "g .\n>m..gm\n m..g\n>  g\n"
+    },
+    {
+      "id": "russian-far-east",
+      "type": "location",
+      "name": "The Russian Far East",
+      "parent": "asia",
+      "ground": "mountains",
+      "terrain": {
+        "w": "forest",
+        "t": "taiga",
+        "u": "tundra"
+      },
+      "origin": {
+        "x": 68,
+        "y": 2
+      },
+      "shape": " .uuuuu.. uu\n>..........uuu\n ...... tt\n>ttt   tt\n tt    t\n>www\n  w\n"
+    },
+    {
+      "id": "sahel",
+      "type": "location",
+      "name": "The Sahel",
+      "parent": "africa",
+      "ground": "desert",
+      "terrain": {
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 36,
+        "y": 14
+      },
+      "shape": " ...  ..\n>.. .........\n vvvvvvvvvvv\n>  v    vvv\n"
+    },
+    {
+      "id": "scandinavia",
+      "type": "location",
+      "name": "Scandinavia",
+      "parent": "europe",
+      "ground": "taiga",
+      "terrain": {
+        "m": "mountains",
+        "u": "tundra"
+      },
+      "origin": {
+        "x": 41,
+        "y": 0
+      },
+      "shape": "  u\n>\n   muu\n> mm..\nmm. ..\n> .\n"
+    },
+    {
+      "id": "southern-africa",
+      "type": "location",
+      "name": "Southern Africa",
+      "parent": "africa",
+      "ground": "savanna",
+      "terrain": {
+        "d": "desert",
+        "g": "grassland",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 42,
+        "y": 22
+      },
+      "shape": " ..\n>.......\n ......\n>ddd..\n ddggg\n> ggmm\n   g\n"
+    },
+    {
+      "id": "southern-cone",
+      "type": "location",
+      "name": "The Pampas and Chile",
+      "parent": "south-america",
+      "ground": "mountains",
+      "terrain": {
+        "w": "forest",
+        "g": "grassland",
+        "v": "savanna",
+        "s": "steppe"
+      },
+      "origin": {
+        "x": 23,
+        "y": 25
+      },
+      "shape": ">   v\n ..wg\n> .wg\n .sss\n>..s\n"
+    },
+    {
+      "id": "tibet-and-the-tarim",
+      "type": "location",
+      "name": "Tibet and the Tarim",
+      "parent": "asia",
+      "ground": "mountains",
+      "terrain": {
+        "d": "desert",
+        "w": "forest",
+        "g": "grassland",
+        "v": "savanna",
+        "s": "steppe"
+      },
+      "origin": {
+        "x": 56,
+        "y": 8
+      },
+      "shape": "  ss\n> ..ggd\n.dddggw\n> .....\n  .. .w\n>     g\n      v\n"
+    },
+    {
+      "id": "west-africa",
+      "type": "location",
+      "name": "West Africa",
+      "parent": "africa",
+      "ground": "savanna",
+      "terrain": {
+        "j": "jungle"
+      },
+      "origin": {
+        "x": 36,
+        "y": 16
+      },
+      "shape": ".\n>.. ....\n jjj j\n"
+    },
+    {
+      "id": "western-australia",
+      "type": "location",
+      "name": "Western Australia",
+      "parent": "oceania",
+      "ground": "desert",
+      "terrain": {
+        "w": "forest",
+        "v": "savanna"
+      },
+      "origin": {
+        "x": 65,
+        "y": 24
+      },
+      "shape": "  vvv\n> ...\nw....\n>....\n ww\n"
+    },
+    {
+      "id": "western-canada",
+      "type": "location",
+      "name": "Western Canada",
+      "parent": "north-america",
+      "ground": "taiga",
+      "terrain": {
+        "w": "forest",
+        "m": "mountains",
+        "s": "steppe"
+      },
+      "origin": {
+        "x": 9,
+        "y": 4
+      },
+      "shape": "mm........\n> mm......\n  mmm.....\n>  wmmmsss\n"
+    },
+    {
+      "id": "western-europe",
+      "type": "location",
+      "name": "Western Europe",
+      "parent": "europe",
+      "ground": "farmland",
+      "terrain": {
+        "j": "jungle",
+        "m": "mountains"
+      },
+      "origin": {
+        "x": 27,
+        "y": 6
+      },
+      "shape": "              ..\n>            ....\n             .m\n>\n\n>\n\n>\n\n>\n\n>\n\n>j\n"
+    },
+    {
+      "id": "western-siberia",
+      "type": "location",
+      "name": "Western Siberia",
+      "parent": "asia",
+      "ground": "tundra",
+      "terrain": {
+        "a": "marsh",
+        "m": "mountains",
+        "s": "steppe",
+        "t": "taiga"
+      },
+      "origin": {
+        "x": 53,
+        "y": 1
+      },
+      "shape": ">     .\n.......\n>m.....\nmtaaatt\n>maaatt\nm  ssss\n>     m\n"
+    },
+    {
+      "id": "arctic-ocean",
+      "type": "location",
+      "name": "The Arctic Ocean",
+      "parent": "the-seas",
+      "ground": "coast",
+      "terrain": {
+        "~": "ocean"
+      },
+      "origin": {
+        "x": 35,
+        "y": 0
+      },
+      "shape": ".~~~~~~. .~~~~~~..~~~~~.... ......~~~~~~~~~~~~~~~~~~~~~~~... .. .. ..\n>.~~~~~~......~~. ......        . ............~~~......~.. .  .  ..  ....\n              ....                        .  ..~.     ..      .. .    .~.\n>                                                                  .\n                                                                ....\n>                                                                ...\n                                                                   .\n"
+    },
+    {
+      "id": "black-sea",
+      "type": "location",
+      "name": "The Black Sea",
+      "parent": "the-seas",
+      "ground": "coast",
+      "origin": {
+        "x": 46,
+        "y": 9
+      },
+      "shape": ">..\n"
+    },
+    {
+      "id": "caribbean",
+      "type": "location",
+      "name": "The Caribbean and the Gulf of Mexico",
+      "parent": "the-seas",
+      "ground": "coast",
+      "terrain": {
+        "~": "ocean"
+      },
+      "origin": {
+        "x": 18,
+        "y": 12
+      },
+      "shape": "  .\n>....\n.... ..~~\n>. ... .~\n   .~..~~\n>   .. ..\n"
+    },
+    {
+      "id": "caspian-sea",
+      "type": "location",
+      "name": "The Caspian Sea",
+      "parent": "the-seas",
+      "ground": "coast",
+      "origin": {
+        "x": 50,
+        "y": 8
+      },
+      "shape": " .\n>.\n .\n"
+    },
+    {
+      "id": "eastern-seas",
+      "type": "location",
+      "name": "The Seas of the East Indies",
+      "parent": "the-seas",
+      "ground": "coast",
+      "terrain": {
+        "~": "ocean"
+      },
+      "origin": {
+        "x": 62,
+        "y": 14
+      },
+      "shape": "   ..~\n> ..~~~\n  .~~~\n>. .~..\n.....\n>..  ..\n .  .~\n> ...~~\n..~~~~\n"
+    },
+    {
+      "id": "indian-ocean",
+      "type": "location",
+      "name": "The Indian Ocean",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 44,
+        "y": 2
+      },
+      "shape": "    -\n>\n\n>\n\n>\n\n>\n\n>\n\n>   -   -\n         --\n>    -   -.--  --\n     - --...- -.--\n>     - -...- -...-\n       -....- -..-\n>      -.....--..-\n     --..........-\n>    -............-\n     -............      .--\n>     --...............--- -\n     - -..............-\n>   -- -.............--\n    -- -............-\n>   -.--.............-\n  --.................-  --\n>--...................---.-\n..........................--\n>...........................-\n............................\n>............................\n"
+    },
+    {
+      "id": "mediterranean",
+      "type": "location",
+      "name": "The Mediterranean",
+      "parent": "the-seas",
+      "ground": "coast",
+      "origin": {
+        "x": 39,
+        "y": 8
+      },
+      "shape": ".\n> ..\n ......\n>   .....\n"
+    },
+    {
+      "id": "north-atlantic",
+      "type": "location",
+      "name": "The North Atlantic",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 22,
+        "y": 2
+      },
+      "shape": "            ---.....--\n>-  -.-   ---- -...--\n  ---.-  -...--.---   -\n>    -.---......- --- -\n     -.........-  -\n>     -.........--\n    --..........-\n>  --...........-\n --............-\n>-..............-\n-.............--\n>-............-\n     ........-\n>    .........-\n     ........-\n>    -........-\n     --.......-\n>      --......------\n"
+    },
+    {
+      "id": "north-pacific-east",
+      "type": "location",
+      "name": "The North Pacific, east",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 79,
+        "y": 3
+      },
+      "shape": ">  --\n ---\n>...-------\n .........--\n>...........-\n ...........-\n>............-\n ............-\n>.............-\n .............--\n>...............-\n ....--.........--\n>....- -.........-\n ....--..........----\n>....................-\n ....................---\n>......................-\n"
+    },
+    {
+      "id": "north-pacific-west",
+      "type": "location",
+      "name": "The North Pacific, west",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 66,
+        "y": 4
+      },
+      "shape": "         -  --\n>     ---  --.\n     -..- -...\n>     -..--...\n     --.......\n>  --- -......\n - ----.......\n>---- -.......\n -..--........\n>-............\n  ............\n>  ...........\n  ............\n>  ...........\n  -...........\n>  ...........\n"
+    },
+    {
+      "id": "south-atlantic",
+      "type": "location",
+      "name": "The South Atlantic",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 24,
+        "y": 20
+      },
+      "shape": "      --.........-\n>       -.........-\n        -.........-\n>       -.........-\n       -..........-\n>       -.........-\n      --..........-\n>     -............-\n    --.............-\n>   -...............-\n  --................\n> -..................\n -..................\n>-...................\n"
+    },
+    {
+      "id": "south-pacific-east",
+      "type": "location",
+      "name": "The South Pacific, east",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 79,
+        "y": 20
+      },
+      "shape": " .....................-\n>......................-\n .--..................-\n>-- -..--..............-\n ---..- -..............--\n>-.....--................-\n .......................-\n>........................-\n .......................-\n>.......................-\n .......................-\n>.......................-\n ......................-\n>.......................-\n"
+    },
+    {
+      "id": "south-pacific-west",
+      "type": "location",
+      "name": "The South Pacific, west",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 68,
+        "y": 20
+      },
+      "shape": "..---.......\n>.-  -......\n    -.......\n>   -......-\n    --..---\n>     -.- --\n      -.--..\n>      -....\n      -.....\n>     -...--\n    --...- -\n>     -..- -\n    --...--.\n>    .......\n"
+    },
+    {
+      "id": "southern-ocean",
+      "type": "location",
+      "name": "The Southern Ocean",
+      "parent": "the-seas",
+      "ground": "ocean",
+      "terrain": {
+        "-": "coast"
+      },
+      "origin": {
+        "x": 0,
+        "y": 34
+      },
+      "shape": ".......................--.......................................................\n>\n"
+    },
+    {
+      "id": "the-seas",
+      "type": "location",
+      "name": "The Seas",
+      "parent": "earth",
+      "group": true
+    }
+  ]
+}

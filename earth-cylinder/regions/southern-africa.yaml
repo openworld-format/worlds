@@ -1,0 +1,20 @@
+id: southern-africa
+type: location
+name: Southern Africa
+parent: africa
+ground: savanna
+terrain:
+  d: desert
+  g: grassland
+  m: mountains
+origin:
+  x: 42
+  y: 22
+shape: |2
+   ..
+  >.......
+   ......
+  >ddd..
+   ddggg
+  > ggmm
+     g

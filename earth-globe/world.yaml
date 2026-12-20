@@ -1,0 +1,49 @@
+format: openworld
+version: "0.14"
+world:
+  title: The Earth, as a globe
+  description: |-
+    The whole Earth as a sphere of 2,562 cells: 2,550 hexagons and the 12 pentagons without which hexagons cannot close. Two of the pentagons are the poles.
+
+    An example of `surface: { form: sphere }` in the OpenWorld Format. Coastlines are real, simplified to the size of a cell; regions, grounds and cities are chosen for play, not for geography lessons.
+  grid:
+    size: 480
+    unit: km
+  orientation:
+    up: n
+  kinds:
+    ocean:
+      name: Ocean
+      moves: swim
+      color: "#4b83bd"
+      description: Open sea, crossed by ship.
+    coast:
+      name: Coast
+      moves: swim
+      color: "#8fc3e6"
+      description: Water in sight of land.
+    pack-ice:
+      name: Pack ice
+      moves: difficult
+      color: "#d8ebf5"
+      description: Sea ice, broken and drifting.
+    jungle:
+      name: Jungle
+      moves: difficult
+      color: "#2f7a3f"
+    savanna:
+      name: Savanna
+      moves: open
+      color: "#c8c060"
+    steppe:
+      name: Steppe
+      moves: open
+      color: "#cdd08c"
+    taiga:
+      name: Taiga
+      moves: difficult
+      color: "#4d7a68"
+    tundra:
+      name: Tundra
+      moves: difficult
+      color: "#b9bfa6"

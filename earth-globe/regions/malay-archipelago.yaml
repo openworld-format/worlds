@@ -1,0 +1,11 @@
+id: malay-archipelago
+type: location
+name: The Malay Archipelago
+parent: asia
+ground: jungle
+origin:
+  x: 61
+  y: 23
+shape: |
+  >..  .
+    . ..

@@ -1,0 +1,10 @@
+id: lagos
+type: location
+name: Lagos
+parent: africa
+site: port
+description: Islands, lagoons and markets that never close.
+ground: savanna
+origin:
+  x: 41
+  y: 22

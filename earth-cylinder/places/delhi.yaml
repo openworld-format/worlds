@@ -1,0 +1,10 @@
+id: delhi
+type: location
+name: Delhi
+parent: asia
+site: city
+description: Seven cities, one on top of the other.
+ground: mountains
+origin:
+  x: 57
+  y: 12

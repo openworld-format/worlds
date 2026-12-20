@@ -1,0 +1,14 @@
+id: greenland
+type: location
+name: Greenland
+parent: north-america
+ground: snow
+origin:
+  x: 24
+  y: 3
+shape: |
+  >.             .
+  ..            .
+  > .           ..
+    .          .
+  >  .

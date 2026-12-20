@@ -1,0 +1,14 @@
+id: west-africa
+type: location
+name: West Africa
+parent: africa
+ground: savanna
+terrain:
+  j: jungle
+origin:
+  x: 36
+  y: 16
+shape: |
+  .
+  >.. ....
+   jjj j

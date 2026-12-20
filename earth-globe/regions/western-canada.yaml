@@ -1,0 +1,17 @@
+id: western-canada
+type: location
+name: Western Canada
+parent: north-america
+ground: taiga
+terrain:
+  m: mountains
+  s: steppe
+  u: tundra
+origin:
+  x: 9
+  y: 7
+shape: |
+  > u         .u
+  ...        ..
+  >mm.       ..
+   mmm      ss

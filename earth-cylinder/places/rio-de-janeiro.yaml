@@ -1,0 +1,10 @@
+id: rio-de-janeiro
+type: location
+name: Rio de Janeiro
+parent: south-america
+site: port
+description: Granite peaks straight out of the bay.
+ground: hills
+origin:
+  x: 29
+  y: 25

@@ -1,0 +1,17 @@
+id: caribbean
+type: location
+name: The Caribbean and the Gulf of Mexico
+parent: the-seas
+ground: coast
+terrain:
+  "~": ocean
+origin:
+  x: 18
+  y: 12
+shape: |2
+    .
+  >....
+  .... ..~~
+  >. ... .~
+     .~..~~
+  >   .. ..

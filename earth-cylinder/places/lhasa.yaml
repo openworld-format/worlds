@@ -1,0 +1,10 @@
+id: lhasa
+type: location
+name: Lhasa
+parent: asia
+site: temple
+description: The palace of a thousand rooms, above the clouds.
+ground: mountains
+origin:
+  x: 60
+  y: 12

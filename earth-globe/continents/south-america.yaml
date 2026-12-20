@@ -1,0 +1,5 @@
+id: south-america
+type: location
+name: South America
+parent: earth
+group: true

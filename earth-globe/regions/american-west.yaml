@@ -1,0 +1,17 @@
+id: american-west
+type: location
+name: The American West
+parent: north-america
+ground: mountains
+terrain:
+  d: desert
+  w: forest
+origin:
+  x: 11
+  y: 11
+shape: |
+  >..     .
+   w.    .
+  >www   .
+    dd  .
+  >      w

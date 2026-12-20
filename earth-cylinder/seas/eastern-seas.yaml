@@ -1,0 +1,20 @@
+id: eastern-seas
+type: location
+name: The Seas of the East Indies
+parent: the-seas
+ground: coast
+terrain:
+  "~": ocean
+origin:
+  x: 62
+  y: 14
+shape: |2
+     ..~
+  > ..~~~
+    .~~~
+  >. .~..
+  .....
+  >..  ..
+   .  .~
+  > ...~~
+  ..~~~~

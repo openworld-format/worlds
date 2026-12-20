@@ -1,0 +1,17 @@
+id: maghreb
+type: location
+name: The Maghreb
+parent: africa
+ground: desert
+terrain:
+  h: heath
+  m: mountains
+origin:
+  x: 37
+  y: 15
+shape: |
+  >   mh
+    mhh
+  >.....
+  .  ...
+  >   .

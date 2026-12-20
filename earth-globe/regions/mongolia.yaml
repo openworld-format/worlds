@@ -1,0 +1,15 @@
+id: mongolia
+type: location
+name: Mongolia
+parent: asia
+ground: steppe
+terrain:
+  d: desert
+  m: mountains
+origin:
+  x: 58
+  y: 10
+shape: |2
+           .
+  >mm.     ..
+   .dd

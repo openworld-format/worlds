@@ -1,0 +1,16 @@
+id: congo-basin
+type: location
+name: The Congo Basin
+parent: africa
+ground: jungle
+terrain:
+  v: savanna
+origin:
+  x: 42
+  y: 22
+shape: |2
+   vvv
+  >.....
+   ....
+  >.....
+    vvv

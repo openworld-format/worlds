@@ -1,0 +1,14 @@
+id: mesopotamia
+type: location
+name: The Levant and Mesopotamia
+parent: asia
+ground: heath
+terrain:
+  d: desert
+  m: mountains
+origin:
+  x: 47
+  y: 11
+shape: |
+  >..m
+     d

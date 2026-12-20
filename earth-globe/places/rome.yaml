@@ -1,0 +1,10 @@
+id: rome
+type: location
+name: Rome
+parent: europe
+site: city
+description: The city on seven hills, built over its own ruins.
+ground: hills
+origin:
+  x: 42
+  y: 13

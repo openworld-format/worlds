@@ -1,0 +1,14 @@
+id: west-antarctica
+type: location
+name: West Antarctica
+parent: antarctica
+ground: snow
+origin:
+  x: 0
+  y: 43
+shape: |
+  >               ..
+                 ...            .
+  >              ...
+  .              ..              ..
+  >               .               .

@@ -1,0 +1,10 @@
+id: tokyo
+type: location
+name: Tokyo
+parent: asia
+site: city
+description: Once the fishing village of Edo.
+ground: hills
+origin:
+  x: 71
+  y: 15

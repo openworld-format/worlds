@@ -1,0 +1,14 @@
+id: japan-and-korea
+type: location
+name: Japan and Korea
+parent: asia
+ground: forest
+terrain:
+  n: hills
+origin:
+  x: 69
+  y: 13
+shape: |
+  >  .
+  .
+  >.n

@@ -1,0 +1,11 @@
+id: iberia
+type: location
+name: Iberia
+parent: europe
+ground: heath
+origin:
+  x: 39
+  y: 13
+shape: |
+  >.
+  .

@@ -1,0 +1,14 @@
+id: madagascar
+type: location
+name: Madagascar
+parent: africa
+ground: savanna
+terrain:
+  g: grassland
+origin:
+  x: 49
+  y: 24
+shape: |2
+   .
+  >.
+   g

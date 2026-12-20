@@ -1,0 +1,22 @@
+id: tibet-and-the-tarim
+type: location
+name: Tibet and the Tarim
+parent: asia
+ground: mountains
+terrain:
+  d: desert
+  w: forest
+  g: grassland
+  v: savanna
+  s: steppe
+origin:
+  x: 56
+  y: 8
+shape: |2
+    ss
+  > ..ggd
+  .dddggw
+  > .....
+    .. .w
+  >     g
+        v

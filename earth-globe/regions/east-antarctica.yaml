@@ -1,0 +1,16 @@
+id: east-antarctica
+type: location
+name: East Antarctica
+parent: antarctica
+ground: snow
+origin:
+  x: 32
+  y: 41
+shape: |
+  >                               ..
+                  ...           .....           .
+  > .            ....           .....           ..
+   .            ....            ....            ..
+  >.             ...             ...             .
+                 ..              ..              .
+  >               .               .               .

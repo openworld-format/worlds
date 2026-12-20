@@ -1,0 +1,10 @@
+id: san-francisco
+type: location
+name: San Francisco
+parent: north-america
+site: port
+description: Hills, fog and a golden gate.
+ground: forest
+origin:
+  x: 13
+  y: 10

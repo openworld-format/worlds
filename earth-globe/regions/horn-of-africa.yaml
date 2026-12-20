@@ -1,0 +1,16 @@
+id: horn-of-africa
+type: location
+name: The Horn of Africa
+parent: africa
+ground: savanna
+terrain:
+  a: marsh
+  m: mountains
+origin:
+  x: 46
+  y: 20
+shape: |2
+     m
+  >  m.
+  aam...
+  >  ...

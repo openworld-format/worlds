@@ -1,0 +1,10 @@
+id: ushuaia
+type: location
+name: Ushuaia
+parent: south-america
+site: port
+description: The town at the end of the world.
+ground: mountains
+origin:
+  x: 23
+  y: 33

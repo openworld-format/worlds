@@ -1,0 +1,16 @@
+id: amazonia
+type: location
+name: Amazonia
+parent: south-america
+ground: jungle
+terrain:
+  v: savanna
+origin:
+  x: 24
+  y: 23
+shape: |
+  >    .
+   .....
+  >.....v
+  ......
+  >  ...v

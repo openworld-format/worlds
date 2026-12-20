@@ -1,0 +1,10 @@
+id: buenos-aires
+type: location
+name: Buenos Aires
+parent: south-america
+site: port
+description: The wide river, then the grass without end.
+ground: steppe
+origin:
+  x: 27
+  y: 33

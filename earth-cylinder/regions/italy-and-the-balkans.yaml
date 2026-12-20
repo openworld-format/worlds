@@ -1,0 +1,15 @@
+id: italy-and-the-balkans
+type: location
+name: Italy and the Balkans
+parent: europe
+ground: mountains
+terrain:
+  f: farmland
+  h: heath
+  n: hills
+origin:
+  x: 42
+  y: 8
+shape: |
+  .f
+  > hn
