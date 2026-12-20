@@ -121,7 +121,7 @@ function draw(cells, width) {
   let text = "";
   const height = Math.max(rows.length, top % 2 ? 1 : 2);
   for (let i = 0; i < height; i++) text += `${(top + i) % 2 ? ">" : ""}${Array.from(rows[i] ?? [], (g) => g ?? " ").join("")}\n`;
-  const terrain = Object.fromEntries([...count.keys()].filter((k) => k !== main).sort().map((k) => [GLYPH[k], k]));
+  const terrain = Object.fromEntries([...count.keys()].filter((k) => k !== main).sort((a, b) => a.localeCompare(b, "en")).map((k) => [GLYPH[k], k]));
   return { ground: main, ...(Object.keys(terrain).length ? { terrain } : {}), origin: { x: left, y: top }, shape: text };
 }
 
