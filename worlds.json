@@ -1,0 +1,21 @@
+[
+  {
+    "id": "five-stations",
+    "name": "The Five Stations",
+    "description": "Five space stations, light years apart, each with a plan of its own and a portal to each of the others. A small example of places that are connected but not next to each other.",
+    "licence": "CC BY 4.0",
+    "start": "anchor-hub"
+  },
+  {
+    "id": "earth-globe",
+    "name": "The Earth, as a globe",
+    "description": "The whole Earth on 2,562 cells: a sphere of hexagons and 12 pentagons, two of them the poles. 67 regions and seas, 30 cities and other places.",
+    "licence": "CC BY 4.0"
+  },
+  {
+    "id": "earth-cylinder",
+    "name": "The Earth, as a cylinder",
+    "description": "The Earth without its poles, 80 hexes round: going east from Japan, you come to America. 66 regions and seas, 28 cities.",
+    "licence": "CC BY 4.0"
+  }
+]

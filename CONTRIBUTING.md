@@ -13,7 +13,9 @@ my-world/
   world.yaml, …    optional: the YAML folder the .owf file is made from
 ```
 
-Send it as a pull request that also adds a line to the table in [README.md](README.md). If you don't use Git, [open an issue](https://github.com/openworld-format/worlds/issues/new) and attach your `.owf` file in a `.zip`, with the licence you choose.
+Send it as a pull request that also adds the world to [`worlds.json`](worlds.json): its folder as `id`, a `name`, a `description` of a sentence or two, its `licence`, and, if it should open somewhere else than where the world says, the id of that place as `start`. Then run `node .github/list.mjs`, which makes the table in the README from that list. Once the pull request is merged, the world is shown at [openworld.observer/worlds](https://openworld.observer/worlds).
+
+If you don't use Git, [open an issue](https://github.com/openworld-format/worlds/issues/new) and attach your `.owf` file in a `.zip`, with the licence you choose.
 
 ## Before you send it
 
